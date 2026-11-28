@@ -71,6 +71,7 @@ PRs are open and under review; I keep this log current as they land.
 | Project | PR | What it changed |
 |---|---|---|
 | [openfga/openfga](https://github.com/openfga/openfga) | [#3454](https://github.com/openfga/openfga/pull/3454) | Complete schema-1.0 removal across typesystem, validation, graph and storage; closes [#3422](https://github.com/openfga/openfga/issues/3422) (Go, under review) |
+| [Tracer-Cloud/opensre](https://github.com/Tracer-Cloud/opensre/pull/7157) | #7157 | Fixed Datadog parsing so an event with `attributes: null` no longer fails the whole page; sync + async logs/events with 3 regression tests (under review) |
 | [Tracer-Cloud/opensre](https://github.com/Tracer-Cloud/opensre/pull/7156) | #7156 | Fixed Windows wizard tests: scoped socket guard to `socketpair()`, kept outbound blocking. Greptile review 5/5, 14 tests + mypy clean |
 | [codewithsadee/foodie](https://github.com/codewithsadee/foodie/pull/14) | #14 | Merged two unthrottled scroll handlers into one passive, rAF-throttled pipeline with a 6-test suite |
 | [zonayedpca/AlgoDS.js](https://github.com/zonayedpca/AlgoDS.js/pull/5) | #5 | Added a typed, pure library API (+752 lines, 41 tests) and fixed five data-structure bugs |
