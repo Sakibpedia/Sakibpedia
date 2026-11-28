@@ -15,6 +15,10 @@
 
 </div>
 
+## Featured: StatLab
+
+[**StatLab**](https://github.com/Sakibpedia/stat-lab) — twenty standalone statistical analysis tools for Windows, each a native `.exe` built with Go. Descriptive statistics, quartiles, histograms, correlation, regression, PCA, k-means, t-tests, ANOVA, chi-square, bootstrap, Bayesian inference, Monte Carlo, power analysis, Markov chains and more. Each repo has detailed use cases, a preview chart, a Windows executable in its release, and unit tests — **43 tests** total. MIT © S M Nazmuz Sakib · sakibpedia@gmail.com.
+
 ## Featured: Lingua Lab
 
 [**Lingua Lab**](https://github.com/Sakibpedia/lingua-lab) — twenty small, dependency-free analytical-linguistics libraries: syllable counting, sentence boundaries, entropy and Zipf, sentiment, RAKE, collocations, word vectors, Soundex, Bengali Unicode, HMM tagging, n-gram language modelling, LDA, analogy solving, edit distance, TextRank, QA metrics, discourse cues, coreference and dialect distance. **83 tests**, standard library only.
@@ -83,7 +87,7 @@ Two more original AI engines, also dependency-free:
 | [**FlowForge**](https://github.com/Sakibpedia/contextpack/tree/main/flowforge) | Workflow engine: DAGs, branches, retries, safe expressions and full traces — 21 tests |
 | [**PromptForge**](https://github.com/Sakibpedia/contextpack/tree/main/promptforge) | Prompt templates, linting, versioning and offline A/B scoring — 25 tests |
 
-Together: **103 unit tests** across five AI + dev engines. With AI Security Lab's 89, Atlas RAG's 65 and Lingua Lab's 83: **340 automated tests** and counting.
+Together: **103 unit tests** across five AI + dev engines. With AI Security Lab's 89, Atlas RAG's 65, Lingua Lab's 83 and StatLab's 43: **383 automated tests** and counting.
 
 ## What I'm working on
 
@@ -130,6 +134,10 @@ PRs are open and under review; I keep this log current as they land.
 
 | Project | What it is |
 |---|---|
+| [stat-lab](https://github.com/Sakibpedia/stat-lab) | Hub for 20 Windows statistical CLI tools with native `.exe` releases |
+| [statsum](https://github.com/Sakibpedia/statsum) | Descriptive statistics CLI (Windows exe) |
+| [linreg](https://github.com/Sakibpedia/linreg) | OLS regression CLI (Windows exe) |
+| [bootstrap](https://github.com/Sakibpedia/bootstrap) | Bootstrap confidence intervals (Windows exe) |
 | [lingua-lab](https://github.com/Sakibpedia/lingua-lab) | Hub for 20 dependency-free analytical-linguistics libraries (83 tests) |
 | [lingua-syllable](https://github.com/Sakibpedia/lingua-syllable) | Rule-based English syllable counting |
 | [lingua-sentiment](https://github.com/Sakibpedia/lingua-sentiment) | Explainable lexicon sentiment with negation handling |
