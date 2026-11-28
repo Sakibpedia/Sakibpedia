@@ -47,7 +47,8 @@ Go · Python · JavaScript · GDScript · Godot 4 · OpenStreetMap
 ## Get in touch
 
 - GitHub: [@Sakibpedia](https://github.com/Sakibpedia)
-- *Add your email, LinkedIn, or X handle here when you're ready.*
+- Email: [sakibpedia@gmail.com](mailto:sakibpedia@gmail.com)
+- *Add your LinkedIn or X handle here when you're ready.*
 
 ---
 
