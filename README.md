@@ -19,6 +19,17 @@
 
 [**Lingua Lab**](https://github.com/Sakibpedia/lingua-lab) — twenty small, dependency-free analytical-linguistics libraries: syllable counting, sentence boundaries, entropy and Zipf, sentiment, RAKE, collocations, word vectors, Soundex, Bengali Unicode, HMM tagging, n-gram language modelling, LDA, analogy solving, edit distance, TextRank, QA metrics, discourse cues, coreference and dialect distance. **83 tests**, standard library only.
 
+## Featured: AI/ML Toolkit
+
+Twenty small, tested AI/ML repositories built from first principles. The flagship is [facial-analytics](https://github.com/Sakibpedia/facial-analytics): face detection, inspectable LBP + HOG descriptors, cosine verification, clustering and face anonymization, with an explicit note about its limits.
+
+| Area | Repositories |
+|---|---|
+| Vision & signal | [facial-analytics](https://github.com/Sakibpedia/facial-analytics) · [image-stats](https://github.com/Sakibpedia/image-stats) · [speech-mfcc](https://github.com/Sakibpedia/speech-mfcc) · [audio-features](https://github.com/Sakibpedia/audio-features) |
+| Algorithms | [kmeans-lite](https://github.com/Sakibpedia/kmeans-lite) · [pca-lite](https://github.com/Sakibpedia/pca-lite) · [naive-bayes-lite](https://github.com/Sakibpedia/naive-bayes-lite) · [decision-tree-lite](https://github.com/Sakibpedia/decision-tree-lite) · [linear-regression-lite](https://github.com/Sakibpedia/linear-regression-lite) · [logistic-regression-lite](https://github.com/Sakibpedia/logistic-regression-lite) |
+| NLP & retrieval | [text-rank](https://github.com/Sakibpedia/text-rank) · [semantic-chunk](https://github.com/Sakibpedia/semantic-chunk) · [sequence-labeler](https://github.com/Sakibpedia/sequence-labeler) · [topic-nmf](https://github.com/Sakibpedia/topic-nmf) · [prompt-budget](https://github.com/Sakibpedia/prompt-budget) |
+| Evaluation & monitoring | [metrics-lab](https://github.com/Sakibpedia/metrics-lab) · [drift-detector](https://github.com/Sakibpedia/drift-detector) · [forecast-lite](https://github.com/Sakibpedia/forecast-lite) · [mf-recommender](https://github.com/Sakibpedia/mf-recommender) · [graph-centrality](https://github.com/Sakibpedia/graph-centrality) |
+
 ## Featured: Atlas RAG
 
 [**Atlas RAG**](https://github.com/Sakibpedia/atlas-rag) — agentic retrieval-augmented generation from first principles. BPE tokenization, BM25, SVD dense embeddings, a learned logistic reranker, a plan → retrieve → reflect loop, grounded answers with citations and abstention, plus a reproducible IR benchmark. **NumPy is the only runtime dependency** — no PyTorch, transformers or API key.
