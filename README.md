@@ -23,6 +23,15 @@ python -m contextpack /path/to/repo --max-tokens 12000 --out context.md
 
 19 unit tests · GitHub Actions on Python 3.10–3.12 · MIT.
 
+Two more original AI engines, also dependency-free:
+
+| Tool | What it is |
+|---|---|
+| [**PocketRAG**](https://github.com/Sakibpedia/pocket-rag) | Local RAG: paragraph-aware chunking, BM25 from scratch, `[file:line]` citations, bring-your-own-model — 16 tests |
+| [**AgentKit**](https://github.com/Sakibpedia/agentkit) | Agent runtime with tool registry, guardrails, step/call budgets, memory and full traces — 22 tests |
+
+Together: **57 unit tests** across three AI + dev repos.
+
 ## What I'm working on
 
 - **AI + developer tooling** — making repositories safe and cheap to feed into LLMs. ContextPack is the first release.
@@ -47,6 +56,8 @@ PRs are open and under review; I keep this log current as they land.
 | Project | What it is |
 |---|---|
 | [contextpack](https://github.com/Sakibpedia/contextpack) | Repository → LLM context bundle, with secret redaction and token budgeting |
+| [pocket-rag](https://github.com/Sakibpedia/pocket-rag) | Local RAG engine with BM25 ranking and source citations |
+| [agentkit](https://github.com/Sakibpedia/agentkit) | Guardrailed agent runtime with memory, budgets and traces |
 | [igi3-2d](https://github.com/Sakibpedia/igi3-2d) | Top-down Bengali stealth campaign with 15 missions set in a real Dhaka neighbourhood (Godot 4) |
 | [igi3-2-5d](https://github.com/Sakibpedia/igi3-2-5d) | Oblique 2.5D stealth campaign built from OpenStreetMap data |
 | [igi3-sontek-kajla](https://github.com/Sakibpedia/igi3-sontek-kajla) | 15 Bengali stealth missions in a dense Dhaka colony |
