@@ -26,7 +26,7 @@
 | [**portlens**](https://github.com/Sakibpedia/portlens) | Go | Concurrent TCP scanner with CIDR expansion, banners and risk triage — 13 tests |
 | [**anomalyd**](https://github.com/Sakibpedia/anomalyd) | Rust | Unsupervised log anomaly detection using z-scores over six features — 14 tests |
 
-**89 automated tests** · GitHub Actions on Linux, macOS and Windows · zero runtime dependencies in three of the four tools. Start at the [hub](https://github.com/Sakibpedia/ai-security-lab).
+**89 automated tests** · native test runners in all four languages · zero runtime dependencies in three of the four tools. Start at the [hub](https://github.com/Sakibpedia/ai-security-lab).
 
 ## Featured: ContextPack
 
