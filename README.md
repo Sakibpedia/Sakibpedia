@@ -89,6 +89,10 @@ PRs are open and under review; I keep this log current as they land.
 
 | Project | What it is |
 |---|---|
+| [repocheck](https://github.com/Sakibpedia/repocheck) | Audits public repos for license, README, CI, tests, manifest and other credibility basics; strict mode for CI |
+| [dcoshield](https://github.com/Sakibpedia/dcoshield) | Verifies that local commits carry a DCO sign-off matching their author before you push |
+| [changelog-tool](https://github.com/Sakibpedia/changelog-tool) | Creates and validates towncrier-style changelog fragments with issue/type/sentence checks |
+| [sigcheck](https://github.com/Sakibpedia/sigcheck) | Audits GPG/SSH signature status on local commits, with JSON and strict modes |
 | [issuehunt](https://github.com/Sakibpedia/issuehunt) | Ranks recent unclaimed issues by maintainer authorship, bug/refactor labels and competition signals; optional linked-PR filtering; 14 tests |
 | [prwatch](https://github.com/Sakibpedia/prwatch) | Terminal dashboard for your open PRs: CI state, review status, Greptile scores and staleness via `gh`, with JSON output; 16 tests |
 | [nullguard](https://github.com/Sakibpedia/nullguard) | AST linter that catches null-after-`dict.get` bugs — born from three real fixes in OpenSRE, pytest and an integration store; 22 tests and a CI matrix |
