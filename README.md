@@ -70,6 +70,8 @@ PRs are open and under review; I keep this log current as they land.
 
 | Project | PR | What it changed |
 |---|---|---|
+| [huggingface/datasets](https://github.com/huggingface/datasets) | [#9224](https://github.com/huggingface/datasets/pull/9224) | Fixed the shard file glob to match generated `.arrow` shards; adds 5 regression tests (open) |
+| [langchain-ai/langchain](https://github.com/langchain-ai/langchain) | [#42154](https://github.com/langchain-ai/langchain/pull/42154) | Kept `stop` when explicit `options` are passed to `ChatOllama` / `OllamaLLM`; closes #42152 (open) |
 | [openfga/openfga](https://github.com/openfga/openfga) | [#3454](https://github.com/openfga/openfga/pull/3454) | Complete schema-1.0 removal across typesystem, validation, graph and storage; closes [#3422](https://github.com/openfga/openfga/issues/3422) (Go, under review) |
 | [Tracer-Cloud/opensre](https://github.com/Tracer-Cloud/opensre/pull/7159) | #7159 | Made the integrations store tolerate malformed records: null credentials and non-mapping entries no longer hide every integration (under review) |
 | [Tracer-Cloud/opensre](https://github.com/Tracer-Cloud/opensre/pull/7156) | #7156 | Fixed Windows wizard tests: scoped socket guard to `socketpair()`, kept outbound blocking. Greptile review 5/5, 14 tests + mypy clean |
