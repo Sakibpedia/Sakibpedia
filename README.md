@@ -89,6 +89,7 @@ PRs are open and under review; I keep this log current as they land.
 
 | Project | What it is |
 |---|---|
+| [prwatch](https://github.com/Sakibpedia/prwatch) | Terminal dashboard for your open PRs: CI state, review status, Greptile scores and staleness via `gh`, with JSON output; 16 tests |
 | [nullguard](https://github.com/Sakibpedia/nullguard) | AST linter that catches null-after-`dict.get` bugs — born from three real fixes in OpenSRE, pytest and an integration store; 22 tests and a CI matrix |
 | [atlas-rag](https://github.com/Sakibpedia/atlas-rag) | Agentic RAG from scratch: BPE, BM25, SVD, learned reranking, abstention and an IR benchmark (Python + NumPy) |
 | [ai-security-lab](https://github.com/Sakibpedia/ai-security-lab) | Hub for four dependency-light AI + security tools across four languages |
