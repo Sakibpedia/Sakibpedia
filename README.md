@@ -70,6 +70,7 @@ PRs are open and under review; I keep this log current as they land.
 
 | Project | PR | What it changed |
 |---|---|---|
+| [pytest-dev/pytest](https://github.com/pytest-dev/pytest) | [#15493](https://github.com/pytest-dev/pytest/pull/15493) | Fixed `monkeypatch.setenv(prepend=...)` adding a trailing separator when the variable was already empty (under review) |
 | [freelawproject/juriscraper](https://github.com/freelawproject/juriscraper) | [#2466](https://github.com/freelawproject/juriscraper/pull/2466) | Added a `coloag` scraper for Colorado Attorney General formal opinions, with backscraping and PDF metadata extraction; closes [#2404](https://github.com/freelawproject/juriscraper/issues/2404) (Python, under review) |
 | [huggingface/datasets](https://github.com/huggingface/datasets) | [#9224](https://github.com/huggingface/datasets/pull/9224) | Fixed the shard file glob to match generated `.arrow` shards; adds 5 regression tests (open) |
 | [langchain-ai/langchain](https://github.com/langchain-ai/langchain) | [#42154](https://github.com/langchain-ai/langchain/pull/42154) | Fix for `stop` with explicit `options` in `ChatOllama` / `OllamaLLM`; closed by automation until a maintainer assigns #42152 — ready to reopen |
