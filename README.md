@@ -15,6 +15,10 @@
 
 </div>
 
+## Featured: Lingua Lab
+
+[**Lingua Lab**](https://github.com/Sakibpedia/lingua-lab) — twenty small, dependency-free analytical-linguistics libraries: syllable counting, sentence boundaries, entropy and Zipf, sentiment, RAKE, collocations, word vectors, Soundex, Bengali Unicode, HMM tagging, n-gram language modelling, LDA, analogy solving, edit distance, TextRank, QA metrics, discourse cues, coreference and dialect distance. **83 tests**, standard library only.
+
 ## Featured: Atlas RAG
 
 [**Atlas RAG**](https://github.com/Sakibpedia/atlas-rag) — agentic retrieval-augmented generation from first principles. BPE tokenization, BM25, SVD dense embeddings, a learned logistic reranker, a plan → retrieve → reflect loop, grounded answers with citations and abstention, plus a reproducible IR benchmark. **NumPy is the only runtime dependency** — no PyTorch, transformers or API key.
@@ -54,7 +58,7 @@ Two more original AI engines, also dependency-free:
 | [**FlowForge**](https://github.com/Sakibpedia/contextpack/tree/main/flowforge) | Workflow engine: DAGs, branches, retries, safe expressions and full traces — 21 tests |
 | [**PromptForge**](https://github.com/Sakibpedia/contextpack/tree/main/promptforge) | Prompt templates, linting, versioning and offline A/B scoring — 25 tests |
 
-Together: **103 unit tests** across five AI + dev engines. With AI Security Lab's 89 and Atlas RAG's 65: **232 automated tests** and counting.
+Together: **103 unit tests** across five AI + dev engines. With AI Security Lab's 89, Atlas RAG's 65 and Lingua Lab's 83: **340 automated tests** and counting.
 
 ## What I'm working on
 
@@ -101,6 +105,11 @@ PRs are open and under review; I keep this log current as they land.
 
 | Project | What it is |
 |---|---|
+| [lingua-lab](https://github.com/Sakibpedia/lingua-lab) | Hub for 20 dependency-free analytical-linguistics libraries (83 tests) |
+| [lingua-syllable](https://github.com/Sakibpedia/lingua-syllable) | Rule-based English syllable counting |
+| [lingua-sentiment](https://github.com/Sakibpedia/lingua-sentiment) | Explainable lexicon sentiment with negation handling |
+| [lingua-pos-hmm](https://github.com/Sakibpedia/lingua-pos-hmm) | From-scratch HMM part-of-speech tagger |
+| [lingua-lda](https://github.com/Sakibpedia/lingua-lda) | Latent Dirichlet Allocation via Gibbs sampling |
 | [repocheck](https://github.com/Sakibpedia/repocheck) | Audits public repos for license, README, CI, tests, manifest and other credibility basics; strict mode for CI |
 | [dcoshield](https://github.com/Sakibpedia/dcoshield) | Verifies that local commits carry a DCO sign-off matching their author before you push |
 | [changelog-tool](https://github.com/Sakibpedia/changelog-tool) | Creates and validates towncrier-style changelog fragments with issue/type/sentence checks |
