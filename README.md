@@ -89,8 +89,9 @@ PRs are open and under review; I keep this log current as they land.
 | [anomalyd](https://github.com/Sakibpedia/anomalyd) | Statistical log anomaly detector (Rust) |
 | [contextpack](https://github.com/Sakibpedia/contextpack) | Repository → LLM context bundle, with secret redaction and token budgeting |
 | [pocket-rag](https://github.com/Sakibpedia/pocket-rag) | Local RAG engine with BM25 ranking and source citations |
-| [agentkit](https://github.com/Sakibpedia/contextpack/tree/main/agentkit) | Guardrailed agent runtime with memory, budgets and traces |
+| [agentkit](https://github.com/Sakibpedia/agentkit) | Guardrailed agent runtime with memory, budgets and traces |
 | [flowforge](https://github.com/Sakibpedia/contextpack/tree/main/flowforge) | Workflow engine with branches, retries and execution traces |
+| [promptforge](https://github.com/Sakibpedia/contextpack/tree/main/promptforge) | Prompt templates, linting, versioning and A/B scoring |
 | [igi3-2d](https://github.com/Sakibpedia/igi3-2d) | Top-down Bengali stealth campaign with 15 missions set in a real Dhaka neighbourhood (Godot 4) |
 | [igi3-2-5d](https://github.com/Sakibpedia/igi3-2-5d) | Oblique 2.5D stealth campaign built from OpenStreetMap data |
 | [igi3-sontek-kajla](https://github.com/Sakibpedia/igi3-sontek-kajla) | 15 Bengali stealth missions in a dense Dhaka colony |
