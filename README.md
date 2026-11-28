@@ -17,8 +17,8 @@
 [**ContextPack**](https://github.com/Sakibpedia/contextpack) turns a repository into one LLM-ready context file — with secrets redacted, a token budget, and **zero dependencies**.
 
 ```bash
-pip install contextpack
-contextpack . --max-tokens 12000 --out context.md
+git clone https://github.com/Sakibpedia/contextpack.git && cd contextpack
+python -m contextpack /path/to/repo --max-tokens 12000 --out context.md
 ```
 
 19 unit tests · GitHub Actions on Python 3.10–3.12 · MIT.
