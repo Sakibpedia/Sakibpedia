@@ -43,10 +43,11 @@ Two more original AI engines, also dependency-free:
 
 | Tool | What it is |
 |---|---|
-| [**PocketRAG**](https://github.com/Sakibpedia/contextpack/tree/main/pocket-rag) | Local RAG: paragraph-aware chunking, BM25 from scratch, `[file:line]` citations, bring-your-own-model — 16 tests |
+| [**PocketRAG**](https://github.com/Sakibpedia/pocket-rag) | Local RAG: paragraph-aware chunking, BM25 from scratch, `[file:line]` citations, bring-your-own-model — 16 tests |
 | [**AgentKit**](https://github.com/Sakibpedia/contextpack/tree/main/agentkit) | Agent runtime with tool registry, guardrails, step/call budgets, memory and full traces — 22 tests |
+| [**FlowForge**](https://github.com/Sakibpedia/contextpack/tree/main/flowforge) | Workflow engine: DAGs, branches, retries, safe expressions and full traces — 21 tests |
 
-Together: **57 unit tests** across three AI + dev repos. With AI Security Lab: **146 automated tests** and counting.
+Together: **78 unit tests** across four AI + dev engines. With AI Security Lab: **146 automated tests** and counting.
 
 ## What I'm working on
 
@@ -79,8 +80,9 @@ PRs are open and under review; I keep this log current as they land.
 | [portlens](https://github.com/Sakibpedia/portlens) | Concurrent TCP scanner with risk triage (Go) |
 | [anomalyd](https://github.com/Sakibpedia/anomalyd) | Statistical log anomaly detector (Rust) |
 | [contextpack](https://github.com/Sakibpedia/contextpack) | Repository → LLM context bundle, with secret redaction and token budgeting |
-| [pocket-rag](https://github.com/Sakibpedia/contextpack/tree/main/pocket-rag) | Local RAG engine with BM25 ranking and source citations |
+| [pocket-rag](https://github.com/Sakibpedia/pocket-rag) | Local RAG engine with BM25 ranking and source citations |
 | [agentkit](https://github.com/Sakibpedia/contextpack/tree/main/agentkit) | Guardrailed agent runtime with memory, budgets and traces |
+| [flowforge](https://github.com/Sakibpedia/contextpack/tree/main/flowforge) | Workflow engine with branches, retries and execution traces |
 | [igi3-2d](https://github.com/Sakibpedia/igi3-2d) | Top-down Bengali stealth campaign with 15 missions set in a real Dhaka neighbourhood (Godot 4) |
 | [igi3-2-5d](https://github.com/Sakibpedia/igi3-2-5d) | Oblique 2.5D stealth campaign built from OpenStreetMap data |
 | [igi3-sontek-kajla](https://github.com/Sakibpedia/igi3-sontek-kajla) | 15 Bengali stealth missions in a dense Dhaka colony |
