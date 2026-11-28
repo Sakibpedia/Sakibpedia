@@ -7,10 +7,26 @@
 [![Follow](https://img.shields.io/github/followers/Sakibpedia?style=social&label=Follow)](https://github.com/Sakibpedia)
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![Go](https://img.shields.io/badge/Go-learning-00ADD8?logo=go&logoColor=white)
+![Go](https://img.shields.io/badge/Go-1.22%2B-00ADD8?logo=go&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-1.70%2B-DEA322?logo=rust&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178C6?logo=typescript&logoColor=white)
+![Security](https://img.shields.io/badge/AI%20%2B%20Security-orange)
 ![Godot](https://img.shields.io/badge/Godot-4-478CBF)
 
 </div>
+
+## Featured: AI Security Lab
+
+[**AI Security Lab**](https://github.com/Sakibpedia/ai-security-lab) — four focused, dependency-light security tools, each in a different language, each with real tests. Defensive use, MIT licensed.
+
+| Tool | Language | What it does |
+|---|---|---|
+| [**promptshield**](https://github.com/Sakibpedia/promptshield) | Python | Prompt-injection & secret-exfiltration detector: Naive Bayes + weighted rules — 34 tests |
+| [**secretsentinel**](https://github.com/Sakibpedia/secretsentinel) | TypeScript | Credential scanner with Shannon-entropy analysis and SARIF output — 28 tests |
+| [**portlens**](https://github.com/Sakibpedia/portlens) | Go | Concurrent TCP scanner with CIDR expansion, banners and risk triage — 13 tests |
+| [**anomalyd**](https://github.com/Sakibpedia/anomalyd) | Rust | Unsupervised log anomaly detection using z-scores over six features — 14 tests |
+
+**89 automated tests** · GitHub Actions on Linux, macOS and Windows · zero runtime dependencies in three of the four tools. Start at the [hub](https://github.com/Sakibpedia/ai-security-lab).
 
 ## Featured: ContextPack
 
@@ -27,14 +43,15 @@ Two more original AI engines, also dependency-free:
 
 | Tool | What it is |
 |---|---|
-| [**PocketRAG**](https://github.com/Sakibpedia/pocket-rag) | Local RAG: paragraph-aware chunking, BM25 from scratch, `[file:line]` citations, bring-your-own-model — 16 tests |
-| [**AgentKit**](https://github.com/Sakibpedia/agentkit) | Agent runtime with tool registry, guardrails, step/call budgets, memory and full traces — 22 tests |
+| [**PocketRAG**](https://github.com/Sakibpedia/contextpack/tree/main/pocket-rag) | Local RAG: paragraph-aware chunking, BM25 from scratch, `[file:line]` citations, bring-your-own-model — 16 tests |
+| [**AgentKit**](https://github.com/Sakibpedia/contextpack/tree/main/agentkit) | Agent runtime with tool registry, guardrails, step/call budgets, memory and full traces — 22 tests |
 
-Together: **57 unit tests** across three AI + dev repos.
+Together: **57 unit tests** across three AI + dev repos. With AI Security Lab: **146 automated tests** and counting.
 
 ## What I'm working on
 
 - **AI + developer tooling** — making repositories safe and cheap to feed into LLMs. ContextPack is the first release.
+- **AI + security** — building small, tested defensive tools in Python, Go, TypeScript and Rust under [AI Security Lab](https://github.com/Sakibpedia/ai-security-lab).
 - **Open source** — hunting down real bugs in popular projects and shipping tested fixes (log below).
 - **Bengali-language games** — small Godot 4 games built on real OpenStreetMap data from neighbourhoods in Dhaka.
 - **Design & visualisation** — Python-based architectural and interior-design studies.
@@ -55,9 +72,14 @@ PRs are open and under review; I keep this log current as they land.
 
 | Project | What it is |
 |---|---|
+| [ai-security-lab](https://github.com/Sakibpedia/ai-security-lab) | Hub for four dependency-light AI + security tools across four languages |
+| [promptshield](https://github.com/Sakibpedia/promptshield) | Prompt-injection detector with a from-scratch Naive Bayes model (Python) |
+| [secretsentinel](https://github.com/Sakibpedia/secretsentinel) | Secret scanner with entropy analysis and SARIF output (TypeScript) |
+| [portlens](https://github.com/Sakibpedia/portlens) | Concurrent TCP scanner with risk triage (Go) |
+| [anomalyd](https://github.com/Sakibpedia/anomalyd) | Statistical log anomaly detector (Rust) |
 | [contextpack](https://github.com/Sakibpedia/contextpack) | Repository → LLM context bundle, with secret redaction and token budgeting |
-| [pocket-rag](https://github.com/Sakibpedia/pocket-rag) | Local RAG engine with BM25 ranking and source citations |
-| [agentkit](https://github.com/Sakibpedia/agentkit) | Guardrailed agent runtime with memory, budgets and traces |
+| [pocket-rag](https://github.com/Sakibpedia/contextpack/tree/main/pocket-rag) | Local RAG engine with BM25 ranking and source citations |
+| [agentkit](https://github.com/Sakibpedia/contextpack/tree/main/agentkit) | Guardrailed agent runtime with memory, budgets and traces |
 | [igi3-2d](https://github.com/Sakibpedia/igi3-2d) | Top-down Bengali stealth campaign with 15 missions set in a real Dhaka neighbourhood (Godot 4) |
 | [igi3-2-5d](https://github.com/Sakibpedia/igi3-2-5d) | Oblique 2.5D stealth campaign built from OpenStreetMap data |
 | [igi3-sontek-kajla](https://github.com/Sakibpedia/igi3-sontek-kajla) | 15 Bengali stealth missions in a dense Dhaka colony |
@@ -67,7 +89,7 @@ PRs are open and under review; I keep this log current as they land.
 
 ## Stack
 
-Python · JavaScript · TypeScript · Go · GDScript · Godot 4 · OpenStreetMap · GitHub Actions
+Python · JavaScript · TypeScript · Go · Rust · GDScript · Godot 4 · OpenStreetMap · GitHub Actions
 
 ## Get in touch
 
