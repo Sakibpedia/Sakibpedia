@@ -19,6 +19,20 @@
 
 [**Lingua Lab**](https://github.com/Sakibpedia/lingua-lab) — twenty small, dependency-free analytical-linguistics libraries: syllable counting, sentence boundaries, entropy and Zipf, sentiment, RAKE, collocations, word vectors, Soundex, Bengali Unicode, HMM tagging, n-gram language modelling, LDA, analogy solving, edit distance, TextRank, QA metrics, discourse cues, coreference and dialect distance. **83 tests**, standard library only.
 
+## Featured: Genome Lab
+
+Twenty Windows-ready genome analysis and genetic engineering tools, each a separate Go repository with a native `.exe`, tests, detailed use cases, a cover image and a demo video. Built and copyrighted by **S M Nazmuz Sakib** · sakibpedia@gmail.com · MIT.
+
+| Category | Repositories |
+|---|---|
+| Sequence composition | [gc-content](https://github.com/Sakibpedia/gc-content) · [fasta-stats](https://github.com/Sakibpedia/fasta-stats) · [cpg-islands](https://github.com/Sakibpedia/cpg-islands) · [genome-n50](https://github.com/Sakibpedia/genome-n50) |
+| Search & counting | [kmer-counter](https://github.com/Sakibpedia/kmer-counter) · [codon-usage](https://github.com/Sakibpedia/codon-usage) · [restriction-sites](https://github.com/Sakibpedia/restriction-sites) · [genome-diff](https://github.com/Sakibpedia/genome-diff) |
+| Genes & variants | [orf-finder](https://github.com/Sakibpedia/orf-finder) · [protein-translate](https://github.com/Sakibpedia/protein-translate) · [snv-effect](https://github.com/Sakibpedia/snv-effect) · [allele-frequency](https://github.com/Sakibpedia/allele-frequency) |
+| Alignment & evolution | [needleman-wunsch](https://github.com/Sakibpedia/needleman-wunsch) · [smith-waterman](https://github.com/Sakibpedia/smith-waterman) · [phylo-distance](https://github.com/Sakibpedia/phylo-distance) · [haplotype-majority](https://github.com/Sakibpedia/haplotype-majority) |
+| Engineering & QC | [primer-tm](https://github.com/Sakibpedia/primer-tm) · [fastq-qc](https://github.com/Sakibpedia/fastq-qc) · [crispr-guide](https://github.com/Sakibpedia/crispr-guide) · [plasmid-cuts](https://github.com/Sakibpedia/plasmid-cuts) |
+
+Start with [gc-content](https://github.com/Sakibpedia/gc-content): run `dist\gc-content.exe sample.fasta`, view the [cover image](https://github.com/Sakibpedia/gc-content/blob/main/assets/cover.png) and the [demo video](https://github.com/Sakibpedia/gc-content/blob/main/assets/demo.mp4).
+
 ## Featured: AI/ML Toolkit
 
 Twenty small, tested AI/ML repositories built from first principles. The flagship is [facial-analytics](https://github.com/Sakibpedia/facial-analytics): face detection, inspectable LBP + HOG descriptors, cosine verification, clustering and face anonymization, with an explicit note about its limits.
