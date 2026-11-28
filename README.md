@@ -77,6 +77,16 @@ PRs are open and under review; I keep this log current as they land.
 | [langchain-ai/langchain](https://github.com/langchain-ai/langchain) | [#42154](https://github.com/langchain-ai/langchain/pull/42154) | Fix for `stop` with explicit `options` in `ChatOllama` / `OllamaLLM`; closed by automation until a maintainer assigns #42152 — ready to reopen |
 | [lexifina/global-law](https://github.com/lexifina/global-law/pull/31) | #31 | Fixed the freshness fixture so `EndsAndPartialRepeals` and `UnreadableCheckouts` stop failing with `ModuleNotFoundError` (2.3k-star international law repo) |
 | [lexifina/global-law](https://github.com/lexifina/global-law/pull/32) | #32 | Replaced a stale `stdin=subprocess.PIPE` assertion with the real invariant: git never inherits the MCP server's stdin |
+| [lexifina/global-law](https://github.com/lexifina/global-law/pull/33) | #33 | Removed a stale `@out_of_date` marker from a now-passing test (UNEXPECTED SUCCESS → OK) |
+| [codewithsadee/foodie](https://github.com/codewithsadee/foodie/pull/15) | #15 | Replaced an undefined `--fs-15` CSS variable with the project's `--fs-4` token |
+| [codewithsadee/foodie](https://github.com/codewithsadee/foodie/pull/16) | #16 | Fixed placeholder navbar/brand/copyright links and added a real `#contact` anchor |
+| [mrhm-dev/full-stack-army](https://github.com/mrhm-dev/full-stack-army/pull/142) | #142 | Replaced a dead Agile diagram hotlink with a self-contained SVG |
+| [TMHSDigital/Spackle](https://github.com/TMHSDigital/Spackle/pull/157) | #157 | Corrected the OpenAI provider row and MCP tool list in the README |
+| [TMHSDigital/Spackle](https://github.com/TMHSDigital/Spackle/pull/158) | #158 | Documented `accepted` status order and the run-level evidence folder |
+| [TMHSDigital/Spackle](https://github.com/TMHSDigital/Spackle/pull/159) | #159 | Clarified `fail-on`, `budget-usd` and severity counts in the GitHub Action |
+| [TMHSDigital/Spackle](https://github.com/TMHSDigital/Spackle/pull/160) | #160 | Fixed the per-command flag list and added `--diff-scope` to the docs |
+| [TMHSDigital/Spackle](https://github.com/TMHSDigital/Spackle/pull/161) | #161 | Refreshed stale `--base-url`, `run-id` and bench help text; `go test -short ./internal/cli` passes |
+| [TMHSDigital/Spackle](https://github.com/TMHSDigital/Spackle/pull/162) | #162 | Made `--offline` refuse `--pr` so no push or `gh` call happens; added validation test |
 | [openfga/openfga](https://github.com/openfga/openfga) | [#3454](https://github.com/openfga/openfga/pull/3454) | Complete schema-1.0 removal across typesystem, validation, graph and storage; closes [#3422](https://github.com/openfga/openfga/issues/3422) (Go, under review) |
 | [Tracer-Cloud/opensre](https://github.com/Tracer-Cloud/opensre/pull/7159) | #7159 | Made the integrations store tolerate malformed records: null credentials and non-mapping entries no longer hide every integration (under review) |
 | [Tracer-Cloud/opensre](https://github.com/Tracer-Cloud/opensre/pull/7156) | #7156 | Fixed Windows wizard tests: scoped socket guard to `socketpair()`, kept outbound blocking. Greptile review 5/5, 14 tests + mypy clean |
