@@ -2,54 +2,67 @@
 
 # S M Nazmuz Sakib
 
-**GitHub: [@Sakibpedia](https://github.com/Sakibpedia)** — building things with Go, Godot, and a lot of curiosity.
+**GitHub: [@Sakibpedia](https://github.com/Sakibpedia)** — building AI-assisted developer tools, open-source fixes, and Bengali-language games.
 
 [![Follow](https://img.shields.io/github/followers/Sakibpedia?style=social&label=Follow)](https://github.com/Sakibpedia)
+![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 ![Go](https://img.shields.io/badge/Go-learning-00ADD8?logo=go&logoColor=white)
 ![Godot](https://img.shields.io/badge/Godot-4-478CBF)
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 
 </div>
 
+## Featured: ContextPack
+
+[**ContextPack**](https://github.com/Sakibpedia/contextpack) turns a repository into one LLM-ready context file — with secrets redacted, a token budget, and **zero dependencies**.
+
+```bash
+pip install contextpack
+contextpack . --max-tokens 12000 --out context.md
+```
+
+19 unit tests · GitHub Actions on Python 3.10–3.12 · MIT.
+
 ## What I'm working on
 
-- **Go & open source** — working through my first upstream contributions, focused on Go tooling and infrastructure. Contribution log below grows as PRs merge.
+- **AI + developer tooling** — making repositories safe and cheap to feed into LLMs. ContextPack is the first release.
+- **Open source** — hunting down real bugs in popular projects and shipping tested fixes (log below).
 - **Bengali-language games** — small Godot 4 games built on real OpenStreetMap data from neighbourhoods in Dhaka.
 - **Design & visualisation** — Python-based architectural and interior-design studies.
 
 ## Open source contributions
 
-*Currently in progress — I'll list merged PRs here as they land.*
+PRs are open and under review; I keep this log current as they land.
 
 | Project | PR | What it changed |
 |---|---|---|
-| — | — | — |
+| [Tracer-Cloud/opensre](https://github.com/Tracer-Cloud/opensre/pull/7156) | #7156 | Fixed Windows wizard tests: scoped socket guard to `socketpair()`, kept outbound blocking. Greptile review 5/5, 14 tests + mypy clean |
+| [codewithsadee/foodie](https://github.com/codewithsadee/foodie/pull/14) | #14 | Merged two unthrottled scroll handlers into one passive, rAF-throttled pipeline with a 6-test suite |
+| [zonayedpca/AlgoDS.js](https://github.com/zonayedpca/AlgoDS.js/pull/5) | #5 | Added a typed, pure library API (+752 lines, 41 tests) and fixed five data-structure bugs |
+| [mrhm-dev/full-stack-army](https://github.com/mrhm-dev/full-stack-army/pull/141) | #141 | Replaced dead diagram hotlinks with self-contained SVGs in the SDLC lesson |
+| [obra/superpowers](https://github.com/obra/superpowers/issues/2757) | report | Reproduced and verified two visual-companion bugs on Windows with Node 22; fix branch ready |
 
 ## Selected projects
 
 | Project | What it is |
 |---|---|
+| [contextpack](https://github.com/Sakibpedia/contextpack) | Repository → LLM context bundle, with secret redaction and token budgeting |
 | [igi3-2d](https://github.com/Sakibpedia/igi3-2d) | Top-down Bengali stealth campaign with 15 missions set in a real Dhaka neighbourhood (Godot 4) |
 | [igi3-2-5d](https://github.com/Sakibpedia/igi3-2-5d) | Oblique 2.5D stealth campaign built from OpenStreetMap data |
 | [igi3-sontek-kajla](https://github.com/Sakibpedia/igi3-sontek-kajla) | 15 Bengali stealth missions in a dense Dhaka colony |
 | [kajla-night-market-tycoon](https://github.com/Sakibpedia/kajla-night-market-tycoon) | Market simulation across 15 business nights, with real Dhaka geography |
 | [mirpur12-flood-response](https://github.com/Sakibpedia/mirpur12-flood-response) | 2.5D emergency rescue game on the streets of Mirpur 12 |
 | [nikunja-bazaar-rpg](https://github.com/Sakibpedia/nikunja-bazaar-rpg) | Market RPG with XP, skills, quests and 15 nights |
-| [AlgoDS.js](https://github.com/Sakibpedia/AlgoDS.js) | Algorithms and data structures implemented in JavaScript |
-| [opensre](https://github.com/Sakibpedia/opensre) | An open-source agent for CI/CD reliability |
-| [superpowers](https://github.com/Sakibpedia/superpowers) | An agentic skills framework and software development methodology |
 
 ## Stack
 
-Go · Python · JavaScript · GDScript · Godot 4 · OpenStreetMap
+Python · JavaScript · TypeScript · Go · GDScript · Godot 4 · OpenStreetMap · GitHub Actions
 
 ## Get in touch
 
 - GitHub: [@Sakibpedia](https://github.com/Sakibpedia)
 - Email: [sakibpedia@gmail.com](mailto:sakibpedia@gmail.com)
-- *Add your LinkedIn or X handle here when you're ready.*
 
 ---
 
-*This repo doubles as my GitHub profile README. It's a work in progress — so am I.*
+*This repo doubles as my GitHub profile README.*
