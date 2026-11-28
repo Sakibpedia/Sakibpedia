@@ -15,6 +15,12 @@
 
 </div>
 
+## Featured: Atlas RAG
+
+[**Atlas RAG**](https://github.com/Sakibpedia/atlas-rag) — agentic retrieval-augmented generation from first principles. BPE tokenization, BM25, SVD dense embeddings, a learned logistic reranker, a plan → retrieve → reflect loop, grounded answers with citations and abstention, plus a reproducible IR benchmark. **NumPy is the only runtime dependency** — no PyTorch, transformers or API key.
+
+65 tests · 26-document corpus · 20 benchmark questions · MIT.
+
 ## Featured: AI Security Lab
 
 [**AI Security Lab**](https://github.com/Sakibpedia/ai-security-lab) — four focused, dependency-light security tools, each in a different language, each with real tests. Defensive use, MIT licensed.
@@ -44,14 +50,15 @@ Two more original AI engines, also dependency-free:
 | Tool | What it is |
 |---|---|
 | [**PocketRAG**](https://github.com/Sakibpedia/pocket-rag) | Local RAG: paragraph-aware chunking, BM25 from scratch, `[file:line]` citations, bring-your-own-model — 16 tests |
-| [**AgentKit**](https://github.com/Sakibpedia/contextpack/tree/main/agentkit) | Agent runtime with tool registry, guardrails, step/call budgets, memory and full traces — 22 tests |
+| [**AgentKit**](https://github.com/Sakibpedia/agentkit) | Agent runtime with tool registry, guardrails, step/call budgets, memory and full traces — 22 tests |
 | [**FlowForge**](https://github.com/Sakibpedia/contextpack/tree/main/flowforge) | Workflow engine: DAGs, branches, retries, safe expressions and full traces — 21 tests |
+| [**PromptForge**](https://github.com/Sakibpedia/contextpack/tree/main/promptforge) | Prompt templates, linting, versioning and offline A/B scoring — 25 tests |
 
-Together: **78 unit tests** across four AI + dev engines. With AI Security Lab: **146 automated tests** and counting.
+Together: **103 unit tests** across five AI + dev engines. With AI Security Lab's 89 and Atlas RAG's 65: **232 automated tests** and counting.
 
 ## What I'm working on
 
-- **AI + developer tooling** — making repositories safe and cheap to feed into LLMs. ContextPack is the first release.
+- **AI + developer tooling** — making repositories safe and cheap to feed into LLMs. ContextPack is the first release; [Atlas RAG](https://github.com/Sakibpedia/atlas-rag) takes retrieval from first principles.
 - **AI + security** — building small, tested defensive tools in Python, Go, TypeScript and Rust under [AI Security Lab](https://github.com/Sakibpedia/ai-security-lab).
 - **Open source** — hunting down real bugs in popular projects and shipping tested fixes (log below).
 - **Bengali-language games** — small Godot 4 games built on real OpenStreetMap data from neighbourhoods in Dhaka.
@@ -74,6 +81,7 @@ PRs are open and under review; I keep this log current as they land.
 
 | Project | What it is |
 |---|---|
+| [atlas-rag](https://github.com/Sakibpedia/atlas-rag) | Agentic RAG from scratch: BPE, BM25, SVD, learned reranking, abstention and an IR benchmark (Python + NumPy) |
 | [ai-security-lab](https://github.com/Sakibpedia/ai-security-lab) | Hub for four dependency-light AI + security tools across four languages |
 | [promptshield](https://github.com/Sakibpedia/promptshield) | Prompt-injection detector with a from-scratch Naive Bayes model (Python) |
 | [secretsentinel](https://github.com/Sakibpedia/secretsentinel) | Secret scanner with entropy analysis and SARIF output (TypeScript) |
