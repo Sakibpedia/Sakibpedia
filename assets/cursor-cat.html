@@ -9,97 +9,134 @@
     * { box-sizing: border-box; }
     body {
       margin: 0;
-      min-height: 100vh;
-      display: grid;
-      place-items: center;
-      background: radial-gradient(circle at 50% 30%, #243049, #111722 70%);
-      color: #e8edf5;
+      min-height: 180vh;
+      background: radial-gradient(circle at 50% 20%, #0b2f24, #05080b 70%);
+      color: #e6edf3;
       font: 16px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif;
       cursor: crosshair;
     }
-    main { text-align: center; padding: 2rem; }
-    h1 { margin: 0 0 .25rem; font-size: 1.6rem; }
-    .hint { margin: 0 0 1rem; color: #9fb0c8; }
-    svg { width: min(70vw, 320px); height: auto; user-select: none; }
+    header { text-align: center; padding: 2.5rem 1rem 1rem; }
+    h1 { margin: 0; font-size: 1.8rem; color: #ff5c5c; }
+    .hint { color: #9fb0c8; margin: .5rem auto; max-width: 44rem; }
+    .stage { position: sticky; top: 12vh; display: grid; place-items: center; }
+    #cat-wrap { transition: transform .18s ease-out; }
+    svg { width: min(70vw, 340px); height: auto; user-select: none; }
     .eye, .pupil { transition: transform .12s ease-out; transform-box: fill-box; transform-origin: center; }
     .blink .eye { transform: scaleY(.08); }
-    .note { max-width: 46rem; margin: 1.25rem auto 0; color: #8698b2; font-size: .9rem; }
-    code { background: #1e293b; padding: .1rem .35rem; border-radius: 4px; }
+    .note {
+      max-width: 48rem; margin: 2rem auto; padding: 1rem; color: #9fb0c8;
+      background: #0d1117; border: 1px solid #30363d; border-radius: 12px; font-size: .9rem;
+    }
+    code { background: #161b22; padding: .1rem .35rem; border-radius: 4px; }
+    .spacer { height: 60vh; }
   </style>
 </head>
 <body>
-  <main>
+  <header>
     <h1>Naz's cat is watching</h1>
-    <p class="hint">Move your cursor — the eyes follow it. Click anywhere to blink.</p>
+    <p class="hint">Move your cursor: eyes, head, body and tail all follow. Scroll and the cat drifts with the screen. Click to blink.</p>
+  </header>
 
-    <svg id="cat" viewBox="0 0 200 200" role="img" aria-label="A cat whose eyes follow your cursor">
-      <defs>
-        <linearGradient id="fur2" x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0" stop-color="#f8ce8b"/>
-          <stop offset="1" stop-color="#dc8a5a"/>
-        </linearGradient>
-      </defs>
+  <div class="stage">
+    <div id="cat-wrap">
+      <svg id="cat" viewBox="0 0 200 200" role="img" aria-label="A cat whose eyes, head and body follow your cursor">
+        <defs>
+          <linearGradient id="fur2" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#f8ce8b"/>
+            <stop offset="1" stop-color="#dc8a5a"/>
+          </linearGradient>
+        </defs>
 
-      <path d="M148 158 C186 158 190 116 168 98" fill="none" stroke="#d98053" stroke-width="13" stroke-linecap="round"/>
-      <ellipse cx="100" cy="156" rx="53" ry="40" fill="url(#fur2)"/>
-      <ellipse cx="100" cy="164" rx="30" ry="24" fill="#fbe3bd"/>
-      <polygon points="58,88 70,40 97,76" fill="#d98053"/>
-      <polygon points="142,88 130,40 103,76" fill="#d98053"/>
-      <polygon points="67,79 73,55 90,77" fill="#f4a9a0"/>
-      <polygon points="133,79 127,55 110,77" fill="#f4a9a0"/>
-      <ellipse cx="100" cy="94" rx="49" ry="43" fill="url(#fur2)"/>
-      <ellipse cx="100" cy="112" rx="26" ry="17" fill="#fbe3bd"/>
+        <g id="cat-tail">
+          <path d="M148 158 C186 158 190 116 168 98" fill="none" stroke="#d98053" stroke-width="13" stroke-linecap="round"/>
+        </g>
 
-      <ellipse class="eye" id="eye-left" cx="80" cy="92" rx="12" ry="14" fill="#fff"/>
-      <ellipse class="eye" id="eye-right" cx="120" cy="92" rx="12" ry="14" fill="#fff"/>
+        <g id="cat-body">
+          <ellipse cx="100" cy="156" rx="53" ry="40" fill="url(#fur2)"/>
+          <ellipse cx="100" cy="164" rx="30" ry="24" fill="#fbe3bd"/>
+        </g>
 
-      <circle class="pupil" id="pupil-left" cx="80" cy="92" r="6" fill="#23364d"/>
-      <circle class="pupil" id="pupil-right" cx="120" cy="92" r="6" fill="#23364d"/>
+        <g id="cat-head">
+          <polygon points="58,88 70,40 97,76" fill="#d98053"/>
+          <polygon points="142,88 130,40 103,76" fill="#d98053"/>
+          <polygon points="67,79 73,55 90,77" fill="#f4a9a0"/>
+          <polygon points="133,79 127,55 110,77" fill="#f4a9a0"/>
+          <ellipse cx="100" cy="94" rx="49" ry="43" fill="url(#fur2)"/>
+          <ellipse cx="100" cy="112" rx="26" ry="17" fill="#fbe3bd"/>
 
-      <polygon points="95,108 105,108 100,114" fill="#b4564a"/>
-      <path d="M100 114 Q93 123 86 116 M100 114 Q107 123 114 116" fill="none" stroke="#a85549" stroke-width="2" stroke-linecap="round"/>
-      <g stroke="#a85549" stroke-width="1.6" stroke-linecap="round" opacity=".8">
-        <path d="M88 108 L58 102 M88 112 L56 114 M112 108 L142 102 M112 112 L144 114"/>
-      </g>
-    </svg>
+          <ellipse class="eye" id="eye-left" cx="80" cy="92" rx="12" ry="14" fill="#fff"/>
+          <ellipse class="eye" id="eye-right" cx="120" cy="92" rx="12" ry="14" fill="#fff"/>
+          <circle class="pupil" id="pupil-left" cx="80" cy="92" r="6" fill="#23364d"/>
+          <circle class="pupil" id="pupil-right" cx="120" cy="92" r="6" fill="#23364d"/>
 
-    <p class="note">
-      This is a small standalone page because GitHub strips <code>&lt;script&gt;</code> from profile READMEs.
-      The README embeds an animated SVG that blinks and swishes its tail instead. Open this file in a browser
-      (or serve it with GitHub Pages) for the real cursor-following behaviour — zero dependencies, ~2 KB of JS.
-    </p>
-  </main>
+          <polygon points="95,108 105,108 100,114" fill="#b4564a"/>
+          <path d="M100 114 Q93 123 86 116 M100 114 Q107 123 114 116" fill="none" stroke="#a85549" stroke-width="2" stroke-linecap="round"/>
+          <g stroke="#a85549" stroke-width="1.6" stroke-linecap="round" opacity=".8">
+            <path d="M88 108 L58 102 M88 112 L56 114 M112 108 L142 102 M112 112 L144 114"/>
+          </g>
+        </g>
+      </svg>
+    </div>
+  </div>
+
+  <div class="spacer"></div>
+
+  <div class="note">
+    This is a standalone page because GitHub strips <code>&lt;script&gt;</code> from profile READMEs.
+    The README embeds an animated SVG that blinks and swishes its tail instead. Open this file in a browser
+    (or serve it with GitHub Pages) for the full cursor-following behaviour — zero dependencies, ~3 KB of JS.
+  </div>
 
   <script>
-    (function () {
-      const svg = document.getElementById('cat');
-      const pairs = [
-        { eye: document.getElementById('eye-left'), pupil: document.getElementById('pupil-left'), x: 80, y: 92 },
-        { eye: document.getElementById('eye-right'), pupil: document.getElementById('pupil-right'), x: 120, y: 92 }
-      ];
-      const MAX = 5.2;
+  (function () {
+    var svg = document.getElementById('cat');
+    var wrap = document.getElementById('cat-wrap');
+    var head = document.getElementById('cat-head');
+    var body = document.getElementById('cat-body');
+    var tail = document.getElementById('cat-tail');
+    var pairs = [
+      { eye: document.getElementById('eye-left'), pupil: document.getElementById('pupil-left'), x: 80, y: 92 },
+      { eye: document.getElementById('eye-right'), pupil: document.getElementById('pupil-right'), x: 120, y: 92 }
+    ];
+    var MAX = 5.4;
+    var clamp = function (v, lo, hi) { return Math.max(lo, Math.min(hi, v)); };
 
-      window.addEventListener('pointermove', function (event) {
-        pairs.forEach(function (pair) {
-          const box = pair.eye.getBoundingClientRect();
-          const cx = box.left + box.width / 2;
-          const cy = box.top + box.height / 2;
-          const dx = event.clientX - cx;
-          const dy = event.clientY - cy;
-          const dist = Math.hypot(dx, dy) || 1;
-          const amount = Math.min(MAX, dist / 28);
-          pair.pupil.setAttribute('cx', (pair.x + (dx / dist) * amount).toFixed(2));
-          pair.pupil.setAttribute('cy', (pair.y + (dy / dist) * amount).toFixed(2));
-        });
-      }, { passive: true });
+    window.addEventListener('pointermove', function (e) {
+      var box = svg.getBoundingClientRect();
+      var cx = box.left + box.width / 2;
+      var cy = box.top + box.height / 2;
+      var dx = e.clientX - cx;
+      var dy = e.clientY - cy;
 
-      let timer;
-      window.addEventListener('pointerdown', function () {
-        svg.classList.add('blink');
-        clearTimeout(timer);
-        timer = setTimeout(function () { svg.classList.remove('blink'); }, 150);
+      pairs.forEach(function (pair) {
+        var eb = pair.eye.getBoundingClientRect();
+        var ex = eb.left + eb.width / 2;
+        var ey = eb.top + eb.height / 2;
+        var vx = e.clientX - ex;
+        var vy = e.clientY - ey;
+        var dist = Math.hypot(vx, vy) || 1;
+        var amt = Math.min(MAX, dist / 26);
+        pair.pupil.setAttribute('cx', (pair.x + vx / dist * amt).toFixed(2));
+        pair.pupil.setAttribute('cy', (pair.y + vy / dist * amt).toFixed(2));
       });
-    })();
+
+      head.setAttribute('transform', 'rotate(' + clamp(dx / 16, -14, 14).toFixed(2) + ' 100 120)');
+      body.setAttribute('transform', 'translate(' + clamp(dx / 90, -5, 5).toFixed(2) + ' ' + clamp(dy / 110, -4, 4).toFixed(2) + ')');
+      tail.setAttribute('transform', 'rotate(' + clamp(dx / 10, -18, 18).toFixed(2) + ' 148 158)');
+    }, { passive: true });
+
+    window.addEventListener('scroll', function () {
+      var drift = -Math.min(80, window.scrollY * 0.07);
+      wrap.style.transform = 'translateY(' + drift.toFixed(1) + 'px)';
+    }, { passive: true });
+
+    var timer;
+    window.addEventListener('pointerdown', function () {
+      svg.classList.add('blink');
+      clearTimeout(timer);
+      timer = setTimeout(function () { svg.classList.remove('blink'); }, 160);
+    });
+  })();
   </script>
 </body>
 </html>

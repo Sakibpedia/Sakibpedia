@@ -1,14 +1,14 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=S%20M%20Nazmuz%20Sakib&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Researcher%20%7C%20Inventor%20%7C%20AI%20Developer%20Tools&descAlignY=52&descSize=18" width="100%" alt="S M Nazmuz Sakib" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0b2f24&height=180&section=header&text=S%20M%20Nazmuz%20Sakib&fontSize=44&fontColor=ff5c5c&animation=fadeIn&fontAlignY=32&desc=Researcher%20%7C%20Inventor%20%7C%20Developer%20Tools&descColor=ffffff&descAlignY=52&descSize=18" width="100%" alt="S M Nazmuz Sakib" />
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&random=false&width=700&lines=S+M+Nazmuz+Sakib;Researcher+%26+Inventor;CMSA%C2%AE+%C2%B7+FPWMP%C2%AE+%C2%B7+FTIP%C2%AE;Building+AI-assisted+developer+tools;Open-source+fixes+with+real+tests)](https://github.com/Sakibpedia)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2ea043&center=true&vCenter=true&random=false&width=720&lines=S+M+Nazmuz+Sakib;Researcher+%26+Inventor;CMSA%C2%AE+%C2%B7+FPWMP%C2%AE+%C2%B7+FTIP%C2%AE;Building+developer+tools+from+scratch;Open-source+fixes+with+real+tests)](https://github.com/Sakibpedia)
 
 # S M Nazmuz Sakib
 
 **Researcher & Inventor** · **CMSA® · FPWMP® · FTIP® · BIDA® · FMVA® · CBCA®**
 
-GitHub: [@Sakibpedia](https://github.com/Sakibpedia) — building AI-assisted developer tools, open-source fixes, and Bengali-language games, backed by a research practice spanning oncology, climate systems, fuzzy logic, and financial analytics.
+GitHub: [@Sakibpedia](https://github.com/Sakibpedia) — building developer tools from first principles, open-source fixes, and Bengali-language games, backed by a research practice spanning oncology, climate systems, fuzzy logic, and financial analytics.
 
 [![Follow](https://img.shields.io/github/followers/Sakibpedia?style=social&label=Follow)](https://github.com/Sakibpedia)
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
@@ -21,15 +21,63 @@ GitHub: [@Sakibpedia](https://github.com/Sakibpedia) — building AI-assisted de
 
 <img src="assets/cat.svg" width="170" alt="An animated cat that blinks, looks around and swishes its tail" />
 
-<sub>Naz's cat keeps watch while you read. It blinks and swishes its tail — [open the cursor-following version](assets/cursor-cat.html) for a cat whose eyes track your mouse (a standalone page, because GitHub strips `<script>` from profile READMEs).</sub>
+<p>
+  <img src="assets/orbit.svg" width="82" alt="Animated atom orbit" />
+  <img src="assets/dna.svg" width="82" alt="Animated DNA helix" />
+  <img src="assets/brain.svg" width="82" alt="Animated brain with pulsing nodes" />
+  <img src="assets/chess-knight.svg" width="82" alt="Bouncing chess knight" />
+  <img src="assets/stars.svg" width="82" alt="Twinkling starfield" />
+  <img src="assets/heartbeat.svg" width="82" alt="Animated heartbeat" />
+</p>
 
-<sub>More toys: [eight animated AI explainers](#ai-explainer-gallery) and a [three-demo playground](assets/ai-playground.html) — k-means, gradient descent and BM25 ranking.</sub>
+<sub>Naz's cat keeps watch while you read. It blinks and swishes its tail — [open the cursor-following version](assets/cursor-cat.html) for a cat whose eyes, head, body and tail track your mouse, and which drifts as you scroll (a standalone page, because GitHub strips `<script>` from profile READMEs).</sub>
+
+<sub>More toys: [eight animated AI explainers](#ai-explainer-gallery), eight ambient animations scattered through this page, and a [three-demo playground](assets/ai-playground.html).</sub>
 
 </div>
 
+## Biodata and GitHub
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### Biodata
+
+| Field | Detail |
+|---|---|
+| **Name** | S M Nazmuz Sakib |
+| **Designations** | CMSA® · FPWMP® · FTIP® · BIDA® · FMVA® · CBCA® |
+| **Role** | Researcher & Inventor |
+| **Education** | LLB (Honours), Dhaka International University, 2019–2023 |
+| **Based in** | Dhaka, Bangladesh |
+| **Chess** | FIDE Arena Grand Master |
+| **Research IDs** | [ORCID](https://orcid.org/0000-0001-9310-3014) · [Google Scholar](https://scholar.google.ca/citations?hl=en&user=x9Pr2WMAAAAJ) · [Scopus](https://www.scopus.com/authid/detail.uri?authorId=57743292000) |
+
+</td>
+<td width="50%" valign="top">
+
+### GitHub
+
+| Field | Detail |
+|---|---|
+| **Profile** | [@Sakibpedia](https://github.com/Sakibpedia) |
+| **Public repositories** | 220+ |
+| **Automated tests** | 383 |
+| **Peer-reviewed output** | 39 publications |
+| **Patents** | 6 across 4 jurisdictions |
+| **Certifications** | 80 |
+| **Editorial role** | Scientific Volume Editor, Springer Nature |
+
+[![Follow](https://img.shields.io/github/followers/Sakibpedia?style=social&label=Follow)](https://github.com/Sakibpedia) ![Repositories](https://img.shields.io/github/repo-count/Sakibpedia?style=social&label=Repos)
+
+</td>
+</tr>
+</table>
+
 ## Contents
 
-[At a glance](#at-a-glance) · [Contribution graph](#contribution-graph) · [Research identity](#research-identity) · [Education](#education) · [Editorial leadership](#editorial-leadership) · [Peer review portfolio](#peer-review-portfolio) · [Corporate formations](#corporate-formations) · [Patents](#patents) · [Publications](#publications) · [Certifications](#certifications) · [Courses authored](#courses-authored) · [Memberships and honours](#memberships-and-honours) · [Software portfolio](#software-portfolio) · [Advanced AI systems](#advanced-ai-systems) · [AI explainer gallery](#ai-explainer-gallery) · [Research to code](#research-to-code) · [What I'm working on](#what-im-working-on) · [Open source contributions](#open-source-contributions) · [Selected projects](#selected-projects) · [How I work](#how-i-work) · [Roadmap](#roadmap) · [Stack](#stack) · [Get in touch](#get-in-touch)
+[Biodata and GitHub](#biodata-and-github) · [At a glance](#at-a-glance) · [Contribution graph](#contribution-graph) · [Research identity](#research-identity) · [Education](#education) · [Editorial leadership](#editorial-leadership) · [Peer review portfolio](#peer-review-portfolio) · [Corporate formations](#corporate-formations) · [Patents](#patents) · [Publications](#publications) · [Certifications](#certifications) · [Courses authored](#courses-authored) · [Memberships and honours](#memberships-and-honours) · [Software portfolio](#software-portfolio) · [Advanced AI systems](#advanced-ai-systems) · [AI explainer gallery](#ai-explainer-gallery) · [Research to code](#research-to-code) · [What I'm working on](#what-im-working-on) · [Open source contributions](#open-source-contributions) · [Selected projects](#selected-projects) · [How I work](#how-i-work) · [Roadmap](#roadmap) · [Stack](#stack) · [Get in touch](#get-in-touch)
 
 ## At a glance
 
@@ -42,7 +90,7 @@ GitHub: [@Sakibpedia](https://github.com/Sakibpedia) — building AI-assisted de
 | Patents and registered designs | 6, filed in Germany, India, the UK and Australia |
 | Certifications and designations | 80, spanning CFI, SAS, Google, AWS, IBM, Autodesk and university specialisations |
 | Editorial role | Designated Scientific Volume Editor, Springer Nature, 2026–present |
-| Interactive explainers | 8 animated SVG diagrams + a 3-demo browser playground |
+| Interactive explainers | 16 animated SVG scenes + a 3-demo browser playground |
 | Languages and tooling | Python, Go, Rust, TypeScript, JavaScript, GDScript, SQL, SARIF, GitHub Actions |
 | Research identity | [ORCID](https://orcid.org/0000-0001-9310-3014) · [Google Scholar](https://scholar.google.ca/citations?hl=en&user=x9Pr2WMAAAAJ) · [Scopus](https://www.scopus.com/authid/detail.uri?authorId=57743292000) |
 
@@ -63,6 +111,8 @@ GitHub: [@Sakibpedia](https://github.com/Sakibpedia) — building AI-assisted de
 ## Research identity
 
 I work across two connected lanes: **shipping small, auditable software** and **publishing peer-reviewed research**. The code is where ideas get executed; the research is where assumptions get stress-tested. Most projects begin as a question in a paper, become a dependency-light command-line tool, and end up as a tested repository with a Windows executable, a README of real use cases, and a CI matrix.
+
+<img src="assets/binary-rain.svg" width="100%" alt="Green binary rain over a dark terminal" />
 
 Three themes repeat throughout both lanes:
 
@@ -328,9 +378,15 @@ The malware-morphing patent is the closest thing to a research-to-code loop in t
 | BELTA – Bangladesh English Language Teachers Association | Lifetime Member | October 2022 – present | 2885 |
 | FIDE – International Chess Federation | Arena Grand Master (AGM) | — | — |
 
+<div align="center">
+<img src="assets/chess-knight.svg" width="180" alt="Bouncing chess knight" />
+</div>
+
 ## Software portfolio
 
 The repositories below are the executable half of the profile. Each suite keeps the same contract: one idea per repo, standard-library-first where possible, native test runners, real use cases in the README, and a machine-readable output mode for CI.
+
+<img src="assets/terminal.svg" width="100%" alt="Terminal window typing out a contextpack command and test results" />
 
 ## Featured: StatLab
 
@@ -421,6 +477,11 @@ The AI work is deliberately built *below* the framework layer. Where a typical d
 | Bounded autonomy | Agents run under step/call budgets; retrievers abstain when evidence is weak; scanners refuse unsafe flag combinations. |
 | Evidence in the output | `[file:line]` citations, SARIF findings, JSON traces and benchmark scores travel with the answer. |
 | Failure modes documented | [facial-analytics](https://github.com/Sakibpedia/facial-analytics) states what LBP/HOG cannot do; the RAG repos state what BM25 and SVD miss. |
+
+<p>
+  <img src="assets/brain.svg" width="48%" alt="Animated research brain with pulsing nodes" />
+  <img src="assets/orbit.svg" width="48%" alt="Animated atom orbit representing first-principles work" />
+</p>
 
 ### Retrieval pipeline (Atlas RAG / PocketRAG)
 
@@ -542,6 +603,10 @@ A malicious instruction is scored by a from-scratch Naive Bayes model plus weigh
 
 The map is thematic rather than a claim that any single repository implements a specific paper — the through-line is the problem class.
 
+<div align="center">
+<img src="assets/dna.svg" width="180" alt="Rotating DNA double helix" />
+</div>
+
 | Research theme | Representative publication | Code counterpart |
 |---|---|---|
 | Customer purchase prediction / recommendations | *Artificial Intelligence Model for Analyzing the Buying Patterns of Customers*; *Restaurant Sales Prediction Using Machine Learning* | [mf-recommender](https://github.com/Sakibpedia/mf-recommender), [logistic-regression-lite](https://github.com/Sakibpedia/logistic-regression-lite), [decision-tree-lite](https://github.com/Sakibpedia/decision-tree-lite) |
@@ -649,6 +714,11 @@ PRs are open and under review; I keep this log current as they land.
 - **Developer tooling** — deeper AST rules for [nullguard](https://github.com/Sakibpedia/nullguard) and additional CI modes for [repocheck](https://github.com/Sakibpedia/repocheck).
 - **Games** — more Dhaka neighbourhoods mapped from OpenStreetMap data into Godot 4 scenes.
 - **Research** — continue the SDG 6 volume editorial work and convert published fuzzy/forecasting models into reproducible reference implementations.
+
+<p>
+  <img src="assets/stars.svg" width="48%" alt="Twinkling starfield with a shooting star" />
+  <img src="assets/heartbeat.svg" width="48%" alt="Animated ECG heartbeat" />
+</p>
 
 ## Stack
 
