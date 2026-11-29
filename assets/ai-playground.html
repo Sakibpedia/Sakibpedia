@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sakibpedia · AI playground</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh;
+    background: radial-gradient(circle at 50% 0%, #1e293b, #0b1120 70%);
+    color: #e2e8f0; font: 15px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  header { text-align: center; padding: 2rem 1rem 1rem; }
+  h1 { margin: 0; font-size: 1.7rem; }
+  header p { color: #94a3b8; max-width: 44rem; margin: .5rem auto 0; }
+  .tabs { display: flex; gap: .5rem; justify-content: center; flex-wrap: wrap; margin: 1rem 0 1.5rem; }
+  button, .tab {
+    background: #1e293b; color: #cbd5e1; border: 1px solid #334155;
+    border-radius: 8px; padding: .5rem .9rem; cursor: pointer; font: inherit;
+  }
+  button:hover, .tab:hover { border-color: #38bdf8; color: #f8fafc; }
+  .tab.active { background: #0369a1; border-color: #38bdf8; color: #fff; }
+  main { max-width: 52rem; margin: 0 auto; padding: 0 1rem 3rem; }
+  .panel { display: none; background: #111c2e; border: 1px solid #263449; border-radius: 14px; padding: 1.25rem; }
+  .panel.active { display: block; }
+  h2 { margin: 0 0 .35rem; font-size: 1.15rem; }
+  .hint { color: #94a3b8; margin: 0 0 1rem; font-size: .9rem; }
+  canvas { width: 100%; height: auto; background: #0b1424; border: 1px solid #263449; border-radius: 10px; display: block; }
+  .row { display: flex; gap: 1rem; align-items: center; flex-wrap: wrap; margin-top: 1rem; }
+  input[type="range"] { flex: 1; min-width: 12rem; }
+  input[type="text"] {
+    flex: 1; min-width: 14rem; background: #0b1424; color: #e2e8f0;
+    border: 1px solid #334155; border-radius: 8px; padding: .55rem .7rem; font: inherit;
+  }
+  .stat { font-variant-numeric: tabular-nums; color: #7dd3fc; }
+  .bar { height: 18px; border-radius: 5px; background: linear-gradient(90deg, #0284c7, #38bdf8); margin: .3rem 0; transition: width .3s; }
+  .doc { margin-bottom: .8rem; }
+  .doc b { font-weight: 600; }
+  .note { color: #64748b; font-size: .85rem; margin-top: 1.5rem; text-align: center; }
+  code { background: #1e293b; padding: .1rem .35rem; border-radius: 4px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Sakibpedia · AI playground</h1>
+  <p>Three tiny from-scratch demos: Lloyd's k-means, gradient descent on a quadratic, and BM25-style ranking. No libraries, no API key, no telemetry.</p>
+</header>
+
+<div class="tabs">
+  <button class="tab active" data-panel="kmeans">k-means</button>
+  <button class="tab" data-panel="gd">gradient descent</button>
+  <button class="tab" data-panel="bm25">BM25 search</button>
+</div>
+
+<main>
+  <section class="panel active" id="kmeans">
+    <h2>k-means · Lloyd iterations</h2>
+    <p class="hint">Click the canvas to add a point and watch the three centroids re-converge. <button id="reseed">Reseed</button></p>
+    <canvas id="km" width="460" height="260"></canvas>
+    <p class="hint">Iteration <span class="stat" id="km-iter">0</span> · points <span class="stat" id="km-n">0</span> · inertia <span class="stat" id="km-inertia">0</span></p>
+  </section>
+
+  <section class="panel" id="gd">
+    <h2>Gradient descent · f(w) = (w − 3)² + 1</h2>
+    <p class="hint">Learning rate <span class="stat" id="lr-val">0.15</span></p>
+    <div class="row">
+      <input type="range" id="lr" min="0.01" max="0.6" step="0.01" value="0.15">
+      <button id="run-gd">Run</button>
+    </div>
+    <canvas id="gdcanvas" width="460" height="260" style="margin-top:1rem"></canvas>
+    <p class="hint">w = <span class="stat" id="w-val">−2.50</span> · loss = <span class="stat" id="loss-val">0.00</span> · steps = <span class="stat" id="steps-val">0</span></p>
+  </section>
+
+  <section class="panel" id="bm25">
+    <h2>BM25 · sparse retrieval from scratch</h2>
+    <p class="hint">Type a query; documents are ranked by a keyword-frequency / inverse-document-frequency score.</p>
+    <div class="row"><input type="text" id="query" placeholder="fuzzy flood warning"></div>
+    <div id="results" style="margin-top:1.25rem"></div>
+  </section>
+
+  <p class="note">These pages are standalone because GitHub strips <code>&lt;script&gt;</code> from profile READMEs. Open this file locally or serve it with GitHub Pages.</p>
+</main>
+
+<script>
+(function () {
+  document.querySelectorAll('.tab').forEach(function (tab) {
+    tab.addEventListener('click', function () {
+      document.querySelectorAll('.tab').forEach(function (t) { t.classList.remove('active'); });
+      document.querySelectorAll('.panel').forEach(function (p) { p.classList.remove('active'); });
+      tab.classList.add('active');
+      document.getElementById(tab.dataset.panel).classList.add('active');
+    });
+  });
+
+  /* ---------- k-means ---------- */
+  var km = document.getElementById('km'), kx = km.getContext('2d');
+  var colors = ['#38bdf8', '#f472b6', '#fbbf24'];
+  var points = [], centroids = [], iter = 0, inertia = 0;
+
+  function seed() {
+    points = [];
+    var centers = [[100, 80], [340, 90], [220, 200]];
+    centers.forEach(function (c, i) {
+      for (var j = 0; j < 22; j++) {
+        points.push({
+          x: Math.max(12, Math.min(448, c[0] + (Math.random() - .5) * 95)),
+          y: Math.max(12, Math.min(248, c[1] + (Math.random() - .5) * 85)),
+          c: i
+        });
+      }
+    });
+    centroids = centers.map(function (c) { return { x: c[0] + (Math.random() - .5) * 40, y: c[1] + (Math.random() - .5) * 40 }; });
+    iter = 0;
+    drawKM();
+  }
+
+  function stepKM() {
+    inertia = 0;
+    var sums = centroids.map(function () { return { x: 0, y: 0, n: 0 }; });
+    points.forEach(function (p) {
+      var best = 0, bd = Infinity;
+      centroids.forEach(function (c, i) {
+        var d = (p.x - c.x) ** 2 + (p.y - c.y) ** 2;
+        if (d < bd) { bd = d; best = i; }
+      });
+      p.c = best;
+      sums[best].x += p.x; sums[best].y += p.y; sums[best].n++;
+      inertia += bd;
+    });
+    sums.forEach(function (s, i) {
+      if (s.n) { centroids[i].x += (s.x / s.n - centroids[i].x) * .35; centroids[i].y += (s.y / s.n - centroids[i].y) * .35; }
+    });
+    iter++;
+    drawKM();
+  }
+
+  function drawKM() {
+    kx.clearRect(0, 0, km.width, km.height);
+    points.forEach(function (p) {
+      kx.fillStyle = colors[p.c];
+      kx.globalAlpha = .85;
+      kx.beginPath(); kx.arc(p.x, p.y, 3.2, 0, Math.PI * 2); kx.fill();
+    });
+    kx.globalAlpha = 1;
+    centroids.forEach(function (c, i) {
+      kx.strokeStyle = colors[i]; kx.lineWidth = 3;
+      kx.beginPath();
+      kx.moveTo(c.x - 7, c.y - 7); kx.lineTo(c.x + 7, c.y + 7);
+      kx.moveTo(c.x + 7, c.y - 7); kx.lineTo(c.x - 7, c.y + 7);
+      kx.stroke();
+    });
+    document.getElementById('km-iter').textContent = iter;
+    document.getElementById('km-n').textContent = points.length;
+    document.getElementById('km-inertia').textContent = Math.round(inertia);
+  }
+
+  km.addEventListener('click', function (e) {
+    var r = km.getBoundingClientRect();
+    points.push({ x: (e.clientX - r.left) * km.width / r.width, y: (e.clientY - r.top) * km.height / r.height, c: 0 });
+    for (var i = 0; i < 12; i++) stepKM();
+  });
+  document.getElementById('reseed').addEventListener('click', seed);
+  seed();
+
+  /* ---------- gradient descent ---------- */
+  var gc = document.getElementById('gdcanvas'), gx = gc.getContext('2d');
+  var lr = document.getElementById('lr'), w = -2.5, steps = 0, running = false;
+  var f = function (x) { return (x - 3) * (x - 3) + 1; };
+  var X = function (x) { return 40 + (x + 3) / 10 * 400; };
+  var Y = function (y) { return 220 - y / 42 * 190; };
+
+  function drawCurve() {
+    gx.clearRect(0, 0, gc.width, gc.height);
+    gx.strokeStyle = '#334155'; gx.lineWidth = 1;
+    gx.beginPath(); gx.moveTo(40, 220); gx.lineTo(440, 220); gx.moveTo(40, 220); gx.lineTo(40, 25); gx.stroke();
+    gx.strokeStyle = '#38bdf8'; gx.lineWidth = 2.5; gx.beginPath();
+    for (var x = -3; x <= 7; x += .05) {
+      var px = X(x), py = Y(f(x));
+      if (x === -3) gx.moveTo(px, py); else gx.lineTo(px, py);
+    }
+    gx.stroke();
+  }
+
+  function drawGD() {
+    drawCurve();
+    gx.fillStyle = '#f43f5e';
+    gx.beginPath(); gx.arc(X(w), Y(f(w)), 7, 0, Math.PI * 2); gx.fill();
+    gx.strokeStyle = '#fff'; gx.lineWidth = 2; gx.stroke();
+    gx.strokeStyle = '#f59e0b'; gx.setLineDash([5, 5]);
+    gx.beginPath(); gx.moveTo(40, Y(1)); gx.lineTo(440, Y(1)); gx.stroke();
+    gx.setLineDash([]);
+    document.getElementById('lr-val').textContent = Number(lr.value).toFixed(2);
+    document.getElementById('w-val').textContent = w.toFixed(2);
+    document.getElementById('loss-val').textContent = f(w).toFixed(3);
+    document.getElementById('steps-val').textContent = steps;
+  }
+
+  function tick() {
+    if (!running) return;
+    w -= Number(lr.value) * 2 * (w - 3);
+    steps++;
+    drawGD();
+    if (Math.abs(w - 3) < .01 || steps >= 400) { running = false; return; }
+    requestAnimationFrame(tick);
+  }
+
+  lr.addEventListener('input', function () { if (!running) { w = -2.5; steps = 0; drawGD(); } });
+  document.getElementById('run-gd').addEventListener('click', function () {
+    w = -2.5; steps = 0;
+    if (!running) { running = true; requestAnimationFrame(tick); }
+  });
+  drawGD();
+
+  /* ---------- BM25 ---------- */
+  var docs = [
+    'A fuzzy logic flood early warning system with rule optimisation for river basins',
+    'Gradient descent and logistic regression from first principles in pure Python',
+    'Retrieval augmented generation with BM25, SVD embeddings and a learned reranker',
+    'A statistical anomaly detector using z-scores over six log features'
+  ];
+  var query = document.getElementById('query'), results = document.getElementById('results');
+  var tokens = function (s) { return (s.toLowerCase().match(/[a-z]+/g) || []); };
+
+  function score(q, d) {
+    var qt = tokens(q), dt = tokens(d), tf = {};
+    dt.forEach(function (t) { tf[t] = (tf[t] || 0) + 1; });
+    var N = docs.length, k = 1.2, b = .75, dl = dt.length;
+    var avgdl = docs.reduce(function (a, x) { return a + tokens(x).length; }, 0) / N;
+    return qt.reduce(function (sum, t) {
+      if (!tf[t]) return sum;
+      var df = docs.filter(function (x) { return tokens(x).indexOf(t) >= 0; }).length;
+      var idf = Math.log(1 + (N - df + .5) / (df + .5));
+      return sum + idf * (tf[t] * (k + 1)) / (tf[t] + k * (1 - b + b * dl / avgdl));
+    }, 0);
+  }
+
+  function render() {
+    var q = query.value.trim();
+    if (!q) { results.innerHTML = '<p class="hint">Start typing to rank the four documents.</p>'; return; }
+    var ranked = docs.map(function (d, i) { return { d: d, s: score(q, d), i: i }; })
+                     .sort(function (a, b) { return b.s - a.s; });
+    var max = ranked[0].s || 1;
+    results.innerHTML = ranked.map(function (r) {
+      var pct = Math.max(2, Math.round(r.s / max * 100));
+      return '<div class="doc"><b>#' + (r.i + 1) + ' · ' + r.s.toFixed(3) + '</b><br>' + r.d +
+             '<div class="bar" style="width:' + pct + '%"></div></div>';
+    }).join('');
+  }
+  query.addEventListener('input', render);
+  render();
+})();
+</script>
+</body>
+</html>

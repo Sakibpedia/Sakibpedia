@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 200" width="480" height="200" role="img" aria-label="Animated k-means clustering with converging centroids">
+  <rect x="1" y="1" width="478" height="198" rx="16" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="20" y="28" font-family="system-ui,sans-serif" font-size="15" font-weight="700" fill="#0f172a">k-means · centroids converge</text>
+
+  <g fill="#3b82f6">
+    <circle cx="118" cy="98" r="4"/><circle cx="132" cy="112" r="4"/><circle cx="104" cy="118" r="4"/>
+    <circle cx="146" cy="92" r="4"/><circle cx="124" cy="134" r="4"/><circle cx="96" cy="88" r="4"/>
+    <circle cx="158" cy="116" r="4"/><circle cx="112" cy="76" r="4"/><circle cx="138" cy="146" r="4"/>
+  </g>
+  <g fill="#f43f5e">
+    <circle cx="336" cy="88" r="4"/><circle cx="352" cy="104" r="4"/><circle cx="322" cy="110" r="4"/>
+    <circle cx="366" cy="82" r="4"/><circle cx="344" cy="132" r="4"/><circle cx="310" cy="94" r="4"/>
+    <circle cx="372" cy="120" r="4"/><circle cx="330" cy="70" r="4"/><circle cx="356" cy="146" r="4"/>
+  </g>
+
+  <g opacity="0.16">
+    <circle cx="126" cy="108" r="48" fill="#3b82f6">
+      <animate attributeName="r" values="60;44;48" dur="4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="344" cy="104" r="46" fill="#f43f5e">
+      <animate attributeName="r" values="36;52;46" dur="4s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <g stroke-width="2.5" stroke-linecap="round">
+    <path d="M120 104 L132 116 M132 104 L120 116" stroke="#1d4ed8">
+      <animateTransform attributeName="transform" type="translate" values="0 0; 6 -2; 0 0" dur="4s" repeatCount="indefinite"/>
+    </path>
+    <path d="M338 100 L350 112 M350 100 L338 112" stroke="#be123c">
+      <animateTransform attributeName="transform" type="translate" values="0 0; -6 3; 0 0" dur="4s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <text x="20" y="182" font-family="system-ui,sans-serif" font-size="10" fill="#64748b">Each pass assigns points to the nearest centroid, then moves the X to the cluster mean.</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 200" width="480" height="200" role="img" aria-label="Animated log anomaly detection with a z-score spike">
+  <rect x="1" y="1" width="478" height="198" rx="16" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="20" y="28" font-family="system-ui,sans-serif" font-size="15" font-weight="700" fill="#0f172a">anomalyd · z-score over six features</text>
+
+  <path d="M45 145 V50 M45 145 H445" stroke="#94a3b8" stroke-width="1.5" fill="none"/>
+  <path d="M50 122 L90 118 L130 126 L170 120 L210 124 L250 119 L290 125 L330 121 L360 123 L380 62 L400 122 L430 120"
+        stroke="#0ea5e9" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M45 96 H445" stroke="#f59e0b" stroke-width="1.4" stroke-dasharray="5 5" fill="none"/>
+  <text x="52" y="91" font-family="system-ui,sans-serif" font-size="10" fill="#b45309">μ + 3σ</text>
+
+  <circle cx="380" cy="62" r="7" fill="#ef4444">
+    <animate attributeName="r" values="5;11;5" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
+
+  <g opacity="0">
+    <rect x="330" y="152" width="120" height="28" rx="8" fill="#fee2e2" stroke="#ef4444"/>
+    <text x="390" y="170" font-family="system-ui,sans-serif" font-size="10" fill="#b91c1c" text-anchor="middle">FLAG · z &gt; 3</text>
+    <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.45;0.5;0.9;1" dur="4s" repeatCount="indefinite"/>
+  </g>
+
+  <text x="20" y="182" font-family="system-ui,sans-serif" font-size="10" fill="#64748b">A single spike crosses the threshold; the detector emits a finding instead of hiding it in the stream.</text>
+</svg>

@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="An animated cat that blinks, looks around and swishes its tail">
+  <defs>
+    <linearGradient id="fur" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f8ce8b"/>
+      <stop offset="1" stop-color="#dc8a5a"/>
+    </linearGradient>
+  </defs>
+
+  <!-- tail -->
+  <path d="M148 158 C186 158 190 116 168 98" fill="none" stroke="#d98053" stroke-width="13" stroke-linecap="round">
+    <animateTransform attributeName="transform" type="rotate"
+      values="0 148 158; 11 148 158; 0 148 158; -9 148 158; 0 148 158"
+      dur="4.5s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- body -->
+  <ellipse cx="100" cy="156" rx="53" ry="40" fill="url(#fur)"/>
+  <ellipse cx="100" cy="164" rx="30" ry="24" fill="#fbe3bd"/>
+
+  <!-- ears -->
+  <polygon points="58,88 70,40 97,76" fill="#d98053"/>
+  <polygon points="142,88 130,40 103,76" fill="#d98053"/>
+  <polygon points="67,79 73,55 90,77" fill="#f4a9a0"/>
+  <polygon points="133,79 127,55 110,77" fill="#f4a9a0"/>
+
+  <!-- head -->
+  <ellipse cx="100" cy="94" rx="49" ry="43" fill="url(#fur)"/>
+  <ellipse cx="100" cy="112" rx="26" ry="17" fill="#fbe3bd"/>
+
+  <!-- eye whites -->
+  <ellipse cx="80" cy="92" rx="12" ry="14" fill="#ffffff"/>
+  <ellipse cx="120" cy="92" rx="12" ry="14" fill="#ffffff"/>
+
+  <!-- pupils that dart around -->
+  <g fill="#23364d">
+    <circle cx="80" cy="92" r="6">
+      <animate attributeName="cx" values="80;86;80;74;80;80" dur="3.4s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="92;90;92;94;92;92" dur="3.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="120" cy="92" r="6">
+      <animate attributeName="cx" values="120;126;120;114;120;120" dur="3.4s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="92;90;92;94;92;92" dur="3.4s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- blinking lids -->
+  <g fill="#e79a68">
+    <ellipse cx="80" cy="92" rx="13" ry="0">
+      <animate attributeName="ry" values="0;0;15;0;0" keyTimes="0;0.44;0.47;0.50;1" dur="5.2s" repeatCount="indefinite"/>
+    </ellipse>
+    <ellipse cx="120" cy="92" rx="13" ry="0">
+      <animate attributeName="ry" values="0;0;15;0;0" keyTimes="0;0.44;0.47;0.50;1" dur="5.2s" repeatCount="indefinite"/>
+    </ellipse>
+  </g>
+
+  <!-- nose and mouth -->
+  <polygon points="95,108 105,108 100,114" fill="#b4564a"/>
+  <path d="M100 114 Q93 123 86 116 M100 114 Q107 123 114 116" fill="none" stroke="#a85549" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- whiskers -->
+  <g stroke="#a85549" stroke-width="1.6" stroke-linecap="round" opacity="0.8">
+    <path d="M88 108 L58 102 M88 112 L56 114 M112 108 L142 102 M112 112 L144 114"/>
+  </g>
+
+  <!-- a little cursor wandering around, being watched -->
+  <g>
+    <polygon points="0,0 0,14 4,10 7,16 10,15 7,9 13,9" fill="#23364d" opacity="0.85">
+      <animateMotion path="M150 62 L168 78 L158 104 L140 88 L150 62" dur="8s" repeatCount="indefinite"/>
+    </polygon>
+  </g>
+</svg>

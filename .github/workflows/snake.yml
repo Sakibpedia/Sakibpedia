@@ -1,0 +1,33 @@
+name: Refresh contribution snake
+
+on:
+  schedule:
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch contribution calendar
+        run: |
+          curl -sSL "https://github.com/users/${{ github.repository_owner }}/contributions" \
+            -o contrib.html
+
+      - name: Generate light and dark snake SVGs
+        run: python scripts/build_snake.py
+
+      - name: Commit refreshed assets
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/snake-dark.svg assets/snake-light.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: refresh contribution snake SVGs"
+            git push
+          fi

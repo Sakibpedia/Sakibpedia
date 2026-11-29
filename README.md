@@ -1,8 +1,14 @@
 <div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=S%20M%20Nazmuz%20Sakib&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Researcher%20%7C%20Inventor%20%7C%20AI%20Developer%20Tools&descAlignY=52&descSize=18" width="100%" alt="S M Nazmuz Sakib" />
+
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&random=false&width=700&lines=S+M+Nazmuz+Sakib;Researcher+%26+Inventor;CMSA%C2%AE+%C2%B7+FPWMP%C2%AE+%C2%B7+FTIP%C2%AE;Building+AI-assisted+developer+tools;Open-source+fixes+with+real+tests)](https://github.com/Sakibpedia)
+
 # S M Nazmuz Sakib
 
-**GitHub: [@Sakibpedia](https://github.com/Sakibpedia)** — building AI-assisted developer tools, open-source fixes, and Bengali-language games.
+**Researcher & Inventor** · **CMSA® · FPWMP® · FTIP® · BIDA® · FMVA® · CBCA®**
+
+GitHub: [@Sakibpedia](https://github.com/Sakibpedia) — building AI-assisted developer tools, open-source fixes, and Bengali-language games, backed by a research practice spanning oncology, climate systems, fuzzy logic, and financial analytics.
 
 [![Follow](https://img.shields.io/github/followers/Sakibpedia?style=social&label=Follow)](https://github.com/Sakibpedia)
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
@@ -13,11 +19,322 @@
 ![Security](https://img.shields.io/badge/AI%20%2B%20Security-orange)
 ![Godot](https://img.shields.io/badge/Godot-4-478CBF)
 
+<img src="assets/cat.svg" width="170" alt="An animated cat that blinks, looks around and swishes its tail" />
+
+<sub>Naz's cat keeps watch while you read. It blinks and swishes its tail — [open the cursor-following version](assets/cursor-cat.html) for a cat whose eyes track your mouse (a standalone page, because GitHub strips `<script>` from profile READMEs).</sub>
+
+<sub>More toys: [eight animated AI explainers](#ai-explainer-gallery) and a [three-demo playground](assets/ai-playground.html) — k-means, gradient descent and BM25 ranking.</sub>
+
 </div>
+
+## Contents
+
+[At a glance](#at-a-glance) · [Contribution graph](#contribution-graph) · [Research identity](#research-identity) · [Education](#education) · [Editorial leadership](#editorial-leadership) · [Peer review portfolio](#peer-review-portfolio) · [Corporate formations](#corporate-formations) · [Patents](#patents) · [Publications](#publications) · [Certifications](#certifications) · [Courses authored](#courses-authored) · [Memberships and honours](#memberships-and-honours) · [Software portfolio](#software-portfolio) · [Advanced AI systems](#advanced-ai-systems) · [AI explainer gallery](#ai-explainer-gallery) · [Research to code](#research-to-code) · [What I'm working on](#what-im-working-on) · [Open source contributions](#open-source-contributions) · [Selected projects](#selected-projects) · [How I work](#how-i-work) · [Roadmap](#roadmap) · [Stack](#stack) · [Get in touch](#get-in-touch)
+
+## At a glance
+
+| Dimension | Detail |
+|---|---|
+| Public repositories | 220+ on GitHub, including 20-tool suites for statistics, linguistics and genomics |
+| Automated tests | 383 across the featured AI, security and developer-tooling repositories |
+| Peer-reviewed output | 39 publications across oncology, AI/ML, climate, blockchain, mathematics and engineering |
+| Verified reviewer assignments | 70, tracked through ORCID and Clarivate |
+| Patents and registered designs | 6, filed in Germany, India, the UK and Australia |
+| Certifications and designations | 80, spanning CFI, SAS, Google, AWS, IBM, Autodesk and university specialisations |
+| Editorial role | Designated Scientific Volume Editor, Springer Nature, 2026–present |
+| Interactive explainers | 8 animated SVG diagrams + a 3-demo browser playground |
+| Languages and tooling | Python, Go, Rust, TypeScript, JavaScript, GDScript, SQL, SARIF, GitHub Actions |
+| Research identity | [ORCID](https://orcid.org/0000-0001-9310-3014) · [Google Scholar](https://scholar.google.ca/citations?hl=en&user=x9Pr2WMAAAAJ) · [Scopus](https://www.scopus.com/authid/detail.uri?authorId=57743292000) |
+
+## Contribution graph
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/snake-light.svg" />
+  <img alt="Animated contribution graph snake built from 365 days of real contribution data" src="assets/snake-dark.svg" width="100%" />
+</picture>
+
+<sub>The snake crawls through days with actual contributions. Light and dark variants follow your GitHub theme; a scheduled workflow refreshes both SVGs.</sub>
+
+</div>
+
+## Research identity
+
+I work across two connected lanes: **shipping small, auditable software** and **publishing peer-reviewed research**. The code is where ideas get executed; the research is where assumptions get stress-tested. Most projects begin as a question in a paper, become a dependency-light command-line tool, and end up as a tested repository with a Windows executable, a README of real use cases, and a CI matrix.
+
+Three themes repeat throughout both lanes:
+
+1. **From first principles.** I prefer to implement BPE, BM25, SVD, Naive Bayes, HMM tagging or z-score anomaly detection myself rather than wrap a black box. The point is to understand failure modes, not just to produce an output.
+2. **Bounds and abstention.** A tool should say *"I don't know"* when evidence is thin. That belief shows up as abstention in [Atlas RAG](https://github.com/Sakibpedia/atlas-rag), explicit limit notes in [facial-analytics](https://github.com/Sakibpedia/facial-analytics), and strict/CI modes in the repository-hygiene tools.
+3. **Reproducibility over spectacle.** Deterministic fixtures, pinned test data, native test runners, and machine-readable output (JSON, SARIF) matter more than a flashy demo.
+
+## Education
+
+| Qualification | Institution | Period | Result |
+|---|---|---|---|
+| Bachelor of Laws (Honours) | Dhaka International University, Dhaka, Bangladesh | 2019 – 2023 | CGPA 3.31 / 4.00 |
+
+Legal training sits behind the compliance work below — corporate filings, registered-agent representation, and the careful reading of licences and data-governance terms that shapes how the open-source tools are released.
+
+## Editorial leadership
+
+| Role | Publisher / body | Period | Scope |
+|---|---|---|---|
+| Designated Scientific Volume Editor | Springer Nature Switzerland AG | 2026 – present | Corresponding book editor for a forthcoming international scientific volume on **SDG 6** — climate technologies and global water-infrastructure engineering frameworks. Verification tracker: Contract ID Edition 688989, [ISBN 9783032403346](https://link.springer.com/book/9783032403346). |
+| Expert Book Chapter Reviewer | IGI Global Publishing | 2022 – 2024 | 15 verified chapter evaluations for technical anthologies in business analytics and software architectures. |
+| Founding contributor to research volumes | Springer Nature, CRC Press / Taylor & Francis, IGI Global | 2022 – present | Book chapters on smart contracts, supply chains, bioeconomy, geriatric dentistry, language disorders, fuzzy decision-making and Web 3. |
+
+## Peer review portfolio
+
+**70 certified evaluations**, logged with ORCID / Clarivate and drawn from Web of Science and Scopus-indexed outlets.
+
+| Journal | Publisher / field | Verified reviews |
+|---|---|---|
+| Current Psychology | Springer Nature · Q1 behavioural science | 31 |
+| Results in Control and Optimization | Elsevier · systems engineering | 6 |
+| Trials | Springer Nature · clinical trial methodology | 4 |
+| Critical Reviews in Oncology / Hematology | Elsevier · clinical medicine | 2 |
+| Global Public Health | Taylor & Francis · global policy and epidemiology | 2 |
+| BSMMU Journal | Bangabandhu Sheikh Mujib Medical University · ad hoc | 2 |
+
+<details>
+<summary>Additional Clarivate-verified general peer-review portfolio</summary>
+
+- Journal of Scientific Research and Reports — 2 reviews
+- Asian Journal of Environment & Ecology — 2 reviews
+- Asian Journal of Advanced Research and Reports — 1 review
+- Microbiology Research Journal International — 1 review
+- Asian Journal of Advances in Agricultural Research — 1 review
+- Uttar Pradesh Journal of Zoology — 1 review
+
+</details>
+
+## Corporate formations
+
+**Founding Director & Incorporator | Global Corporate Formations | October 2022 – April 2024** (varying operating statuses).
+
+- **GLOBAL COMPUTER SUPPORT LTD** — London, UK, Company No. **14399845**. Founding subscriber and statutory director; executed incorporation, the Statement of Compliance and the formal registry filings.
+- **S M Nazmuz Sakib LLC** — Colorado, USA, Entity ID **20228036456**. Formed as a domestic entity to manage cross-border compliance infrastructure and provide official corporate representation.
+- **Registered Agent portfolio** — administrative framework for the LLC as designated registered agent for regional startups, including *Bachelor of Science in Physiotherapy Students' Forum Limited* (CO ID 20228060035) and *11111... LLC* (CO ID 20228149843).
+
+## Patents
+
+| # | Invention | Jurisdiction / date | Record |
+|---|---|---|---|
+| 1 | Neuro-Generative Adversarial Mechanism for Real-Time Malware Morphing Detection and Counteraction in High-Density Edge Networks | Germany · November 2025 | [DPMA 2020251069113](https://register.dpma.de/DPMAregister/pat/register?AKZ=2020251069113) |
+| 2 | Smart Bluetooth Hearing and Communication Device | India · May 2025 | [Design application](https://search.ipindia.gov.in/DesignQRStatus/PDF_Viewer.aspx?AppNo=NDQ4MTM1LTAwMQ%3D%3D&CNo=MTk5NjQw) |
+| 3 | Machine Learning Based Personalized Learning Device | India · March 2025 | [Design application](https://search.ipindia.gov.in/DesignQRStatus/PDF_Viewer.aspx?AppNo=NDQzMTgxLTAwMQ==&CNo=MTk1MTg4) |
+| 4 | Medical Apparatus For Transdermal Delivery Of Insulin | UK · November 2024 – November 2029 | Registered Design **6404343** · [IPO design search](https://www.registered-design.service.gov.uk/find/) |
+| 5 | Network Security Managing Device | India · May 2024 | [Design application](https://search.ipindia.gov.in/DesignQRStatus/PDF_Viewer.aspx?AppNo=NDE2ODIxLTAwMQ==&CNo=MTc0MDIw) |
+| 6 | Computing Apparatus for Analyzing Plant Immunity | Australia · March 2026 | [Design 202520092](https://search.ipaustralia.gov.au/designs/search/details/202520092?s=f1bcd4d7-e388-41f6-a646-b7ee2d397fac) |
+
+The malware-morphing patent is the closest thing to a research-to-code loop in this portfolio: adversarial thinking from the security tools, edge-network constraints, and the same defensive posture used in [AI Security Lab](https://github.com/Sakibpedia/ai-security-lab).
+
+## Publications
+
+39 peer-reviewed articles, chapters and conference contributions. A few clusters:
+
+- **AI and machine learning** — customer buying-pattern models, restaurant sales prediction, fuzzy-logic flood early-warning systems, recommender systems.
+- **Oncology and clinical data** — DNA damage under chemotherapy, tumour/microbiome co-evolution, radiation response and late effects, neutrophil-to-lymphocyte ratios, comparative cancer datasets.
+- **Climate and environment** — aerosol–sea-ice feedback, Arctic melting, deforestation, sediment contamination, electrochemical wastewater treatment, oil and gas landscape impact.
+- **Blockchain and finance** — smart contracts, supply-chain transparency, crypto/NFT/metaverse, fixed-point theory in insurance loss modelling.
+- **Mathematics and theory** — symmetric perpendicular bisectors, quantum modular arithmetic, adaptive compositionality in categories, algebraic concepts and information security.
+- **Engineering and health systems** — IoMT remote monitoring, LiDAR overview, 3D reconstruction in hepatic surgery, pulsed electromagnetic field therapy.
+- **Society and education** — group vs self revision in mathematics, sociology of culture in Bangladesh and India, Nazrul/Tagore/Humayun Ahmed comparisons, salutogenic marketing in geriatric dentistry.
+
+<details>
+<summary>Complete publication list (39 entries)</summary>
+
+1. *Investigation of The DNA Damage of White Blood Cell in Cancer Patients Under Chemotherapy and Normal People* — The Asian Pacific Journal of Cancer Nursing (APJCN), APOCP.
+2. *Group Revision is Better Than Self-Revision in Case of Mathematics* — Noumerico, Vol. 3 No. 1 (2025), Tribakti Lirboyo Islamic University.
+3. *The 2003 US Intervention of Iraq: Objectives, Implications, and Global Security Dynamics* — Handbook of Migration, International Relations and Security in Asia, Springer Nature.
+4. *The Detrimental Impacts of Deforestation: Causes, Effects, and Potential Solutions* — Journal of Natural and Applied Sciences of Pakistan, Vol. 6 Issue 2, Kinnaird College for Women.
+5. *Optimizing Beneficial Oral Hygiene Care: Transitioning from Manual Brushing and Utilizing Powered Toothbrushes* — Update Dental College Journal, Bangladesh.
+6. *Blockchain Technology for Smart Contracts* — Blockchain Technology in the Automotive Industry, CRC Press, Taylor & Francis Group.
+7. *Kinetics of Sodium Hydroxide and Ethyl Acetate Reaction in A Continuous Stirred Tank Reactor* — Journal of Natural and Applied Sciences of Pakistan, Vol. 6 Issue 1.
+8. *Evaluation of Three-Dimensional Reconstruction Technology in Precision Hepatectomy for Primary Liver Cancer* — Formosan Journal of Surgery, Taiwan Surgical Association & Wolters Kluwer Health.
+9. *Internet of Medical Things (IoMT) for Remote Healthcare Monitoring Using Wearable Sensors* — IJCRT, Sindh Madressatul Islam University.
+10. *Analysis of Fundamental Algebraic Concepts and Information Security System* — Noumerico, Vol. 2 No. 1 (2024).
+11. *Mathematical Models and Formulas for Language Development and Disorders* — Childhood Developmental Language Disorders, IGI Global.
+12. *Blockchain Technology for Smart Contracts: Enhancing Trust, Transparency, and Efficiency in Supply Chain Management* — IGI Global.
+13. *Salutogenic Marketing in the Elderly: Leveraging Digital Transformation in Geriatric Dentistry* — Geriatric Dentistry in the Age of Digital Technology, IGI Global.
+14. *Fixed Point Theory and Insurance Loss Modeling: An Unlikely Pairing* — Advancement in Business Analytics Tools for Higher Financial Performance, IGI Global.
+15. *Navigating the New Frontier of Finance, Art, and Marketing: Cryptocurrencies, NFTs, and Metaverse* — Concepts, Technologies, Challenges, and the Future of Web 3, IGI Global.
+16. *Assessing enrichment and contamination of sediments in the effluent canal of the ore processing industry and Naviundu River in Lubumbashi, DRC* — EQA – International Journal of Environmental Quality, University of Bologna.
+17. *The Role of Innovation in Driving the Bioeconomy: The Challenges and Opportunities* — Handbook of Research on Bioeconomy and Economic Ecosystems, IGI Global.
+18. *Exploring the Intersection of Software Engineering and Mobile Technology from 2010 to 2021* — JINITA, Politeknik Negeri Cilacap, Indonesia.
+19. *Comparing the sociology of culture in Bangladesh and India* — Simulacra, Vol. 6 Issue 1 (2023), Universitas Trunojoyo Madura.
+20. *Artificial Intelligence Model for Analyzing the Buying Patterns of Customers* — Handbook of Research on AI and Machine Learning Applications in Customer Support and Analytics, IGI Global.
+21. *Restaurant Sales Prediction Using Machine Learning* — Handbook of Research on AI and Machine Learning Applications in Customer Support and Analytics, IGI Global.
+22. *S M Nazmuz Sakib's Hypothesis of Aerosol-Sea Ice Feedback: Implications for Climate System Dynamics* — Asian Pacific Journal of Environment and Cancer, APOCP.
+23. *Assessing the Impact of Arctic Melting in the Predominantly Multilateral World System* — Asian Pacific Journal of Environment and Cancer, APOCP.
+24. *Electrochemical Waste Water Treatment* — Waste Technology, Vol. 10 No. 1 (2022), Universitas Diponegoro.
+25. *LiDAR Technology - An Overview* — IUP Journal of Electrical & Electronics Engineering, Vol. 15 Issue 1.
+26. *The Impact of Oil and Gas Development on the Landscape and Surface in Nigeria* — Asian Pacific Journal of Environment and Cancer, APOCP.
+27. *A Novel Approach for Multi-cluster-Based River Flood Early Warning System Using Fuzzy-Logic-Based Learning and Rule Optimization* — Applications of Fuzzy Logic in Decision Making and Management Science, Springer Nature.
+28. *S M Nazmuz Sakib's Theorem of Symmetric Perpendicular Bisectors in Isosceles Triangles* — Noumerico, Vol. 3 No. 2 (2025).
+29. *S M Nazmuz Sakib's Microbiological Tumor Evolutionary Equation (MTEE)* — APJCN, APOCP.
+30. *An Assessment of the Consequence of Hypofractionated Radiotherapy in Advanced-Stage Cerebral Tumor Individuals* — APJCN, APOCP.
+31. *S M Nazmuz Sakib MechanoTranscriptomic Gradient Alignment: A Directional Co-Gradient Biomarker and Flux Coefficient* — APJCN, APOCP.
+32. *Effect of Pulsed Electromagnetic Field Therapy on Recovery from Fatiguing Exercise: A Randomized Controlled Trial* — Exercise and Quality of Life Journal, 17(2), 48–64 (2025).
+33. *S M Nazmuz Sakib's Quantum Modular Arithmetic Theory: A New Paradigm* — Journal of Natural and Applied Sciences Pakistan, 7(2), 2316–2333 (2025).
+34. *S M Nazmuz Sakib's Formula for Adaptive Compositionality in Categories* — Noumerico, Vol. 4 No. 1 (2026).
+35. *Pretreatment Neutrophil-to-Lymphocyte Ratio as a Predictor of Response to Definitive Chemoradiotherapy in Locally Advanced Cervical Cancer* — Asian Pacific Journal of Environment and Cancer · [doi:10.31557/APJEC.3145.20260919](https://doi.org/10.31557/APJEC.3145.20260919).
+36. *Converging Cancer Profiles in Bangladesh: A Comparative Statistical Analysis of Blood, Lung, Breast, and Cervical Cancer Datasets* — APJCN · [doi:10.31557/APJCN.3144.20260915](https://doi.org/10.31557/APJCN.3144.20260915).
+37. *Impact of Servitized Corporate Models in Providing A Competitive Edge to The Manufacturing Industry* — JTRM, 7(2), 99–128 · [doi:10.48182/jtrm.v7i2.168](https://doi.org/10.48182/jtrm.v7i2.168).
+38. *An Exploratory Quantitative Comparison of Nazrul, Tagore, and Humayun Ahmed* — Noumerico, 4(2), 202–222.
+39. *Latent Sarcomatous Consequences of Therapeutic Irradiation in Long-Term Brain Tumor Survivors* — APJCN.
+
+</details>
+
+## Certifications
+
+80 credentials, grouped by issuing body and depth.
+
+<details>
+<summary>CFI designations (6)</summary>
+
+- CMSA® — Capital Markets & Securities Analyst, Corporate Finance Institute
+- FPWMP® — Financial Planning & Wealth Management Professional, CFI
+- FTIP® — FinTech Industry Professional, CFI
+- BIDA® — Business Intelligence & Data Analyst, CFI
+- FMVA® — Financial Modeling & Valuation Analyst, CFI
+- CBCA® — Commercial Banking & Credit Analyst, CFI
+
+</details>
+
+<details>
+<summary>CPD diploma certifications (22)</summary>
+
+1. Advanced Diploma in Political Ideologies
+2. Advanced Diploma in Tissue Engineering
+3. Advanced Diploma in Genetic Engineering – Theory and Application
+4. Advanced Diploma in Soil Science and Technology
+5. Advanced Diploma in Production & Operation Management
+6. Advanced Diploma in Modelling and Analytics for Supply Chain Management
+7. Advanced Diploma in Principles of Industrial Engineering
+8. Advanced Diploma in Tourism and Hospitality Management
+9. Diploma in Fashion Design
+10. Diploma in Nutrition, Therapeutics and Health
+11. Diploma in Biology
+12. Diploma in Pharmacy Technician
+13. Diploma in Energy Economics, Energy Systems and Environmental Impact
+14. Diploma in Community Psychology
+15. Diploma in Training of Trainers
+16. Diploma in Effective Human Resource Administration
+17. Diploma in Audio System Engineering
+18. Diploma in ISO Standards – Integrated Management System (IMS)
+19. Diploma in Lean Manufacturing – Productive Management with Fundamental Tools
+20. Diploma in Web Design
+21. Diploma in Human Resources
+22. Diploma in Basic English Grammar
+
+</details>
+
+<details>
+<summary>Non-CPD diplomas (2)</summary>
+
+- Software Test Engineer Diploma Certificate (Advanced)
+- Business Administration Diploma Certificate (Foundation)
+
+</details>
+
+<details>
+<summary>Professional certifications (18)</summary>
+
+- Unilever Digital Marketing Analyst — Unilever
+- AWS Cloud Solutions Architect — Amazon Web Services
+- Essential Technologies for Business — IBM
+- PwC GST Taxation Executive — PricewaterhouseCoopers
+- ADP Entry-Level Payroll Specialist — ADP
+- Liberty Mutual Insurance Sales Agent — Liberty Mutual Insurance
+- Microsoft UX Design — Microsoft
+- Keller Williams Real Estate Agent — Keller Williams Realty
+- HRCI Human Resource Associate — HR Certification Institute
+- SAS Statistical Business Analyst — SAS Education
+- SAS Visual Business Analytics — SAS Education
+- Google Project Management — Google
+- Google Business Intelligence — Google
+- Google Digital Marketing & E-Commerce — Google
+- Google IT Support — Google
+- Google Data Analytics — Google
+- Meta Social Media Marketing — Meta
+- Tally Bookkeeper — Tally Education Private Limited
+
+</details>
+
+<details>
+<summary>Specialisation certifications (29)</summary>
+
+- Strategy and Finance for the Lifecycle of a Social Business — Yunus Social Business
+- Sustainability Analyst Fundamentals — Arizona State University
+- PepsiCo: Water Stewardship — PepsiCo
+- Business and Marketing Strategies — University of London
+- American Politics, Foreign Policy, and US-India Ties — O.P. Jindal Global University
+- Modern and Contemporary Art and Design — The Museum of Modern Art (MoMA)
+- Digital Health — Imperial College London
+- Advanced Digital Transformation — IIM Ahmedabad
+- Qualitative Research Design and Methods for Public Health — Emory University
+- Qualitative Research Methods in Psychology — American Psychological Association & PsycLearn
+- Psychological Research — American Psychological Association & PsycLearn
+- Energy Production, Distribution & Safety — University at Buffalo & Stony Brook University
+- Project Management — University of Colorado Boulder
+- Introduction to Blockchain — AICPA
+- Graphic Design — California Institute of the Arts
+- Managing Major Engineering Projects — University of Leeds
+- Recommender Systems — University of Minnesota
+- Six Sigma Yellow Belt — Kennesaw State University
+- AWS Fundamentals — Amazon Web Services
+- Engineering Project Management — Rice University
+- Autodesk Generative Design for Manufacturing — Autodesk
+- Project Management Principles and Practices — University of California, Irvine
+- Project Management & Other Tools for Career Development — University of California, Irvine
+- Six Sigma Green Belt — Kennesaw State University
+- Career Success — University of California, Irvine
+- Human Resource Management: HR for People Managers — University of Minnesota
+- Autodesk CAD/CAM/CAE for Mechanical Engineering — Autodesk
+- Cryptocurrencies & Digital Assets — Corporate Finance Institute
+- Finance for Non-Finance Managers — Corporate Finance Institute
+
+</details>
+
+<details>
+<summary>Language certifications (3)</summary>
+
+- TESOL — Teaching English to Speakers of Other Languages, Arizona State University
+- TEFL — Teaching English as a Foreign Language, Teacher Record
+- EF SET English Certificate — C2 Advanced, EF Education First
+
+</details>
+
+## Courses authored
+
+| Platform | Period | Contributions |
+|---|---|---|
+| Eduonix | February 2022 – present | *Webflow Animation*, *Forensic Psychology Basics* (Russian), *Grundlagen der Soziologie*, *Philosophy of Astro-Biology*, *Philosophy of Psychology* |
+| BitDegree | 2021 – present | *MMO – Make Money Online, Theory & Application*, *Foundation Diploma in Information Systems (FDIS)* |
+| Teachlr | 2021 – 2023 | Several published courses |
+| Udemy | 2019 – 2022 | Various published courses |
+
+## Memberships and honours
+
+| Body | Status | Period | ID |
+|---|---|---|---|
+| Bangladesh Computer Society | Associate Member (Lifetime) | June 2025 – present | AM16199 |
+| International Association of Engineers (IAENG) | Member | May 2025 – present | 519570 |
+| Scholars Academic and Scientific Society | Fellow | February 2025 – present | SAS/FSASS/821/2025 |
+| BELTA – Bangladesh English Language Teachers Association | Lifetime Member | October 2022 – present | 2885 |
+| FIDE – International Chess Federation | Arena Grand Master (AGM) | — | — |
+
+## Software portfolio
+
+The repositories below are the executable half of the profile. Each suite keeps the same contract: one idea per repo, standard-library-first where possible, native test runners, real use cases in the README, and a machine-readable output mode for CI.
 
 ## Featured: StatLab
 
-[**StatLab**](https://github.com/Sakibpedia/stat-lab) — twenty standalone statistical analysis tools for Windows, each a native `.exe` built with Go. Descriptive statistics, quartiles, histograms, correlation, regression, PCA, k-means, t-tests, ANOVA, chi-square, bootstrap, Bayesian inference, Monte Carlo, power analysis, Markov chains and more. Each repo has detailed use cases, a preview chart, a Windows executable in its release, and unit tests — **43 tests** total. MIT © S M Nazmuz Sakib · sakibpedia@gmail.com.
+[**StatLab**](https://github.com/Sakibpedia?tab=repositories&q=stat) — twenty standalone statistical analysis tools for Windows, each a native `.exe` built with Go. Descriptive statistics, quartiles, histograms, correlation, regression, PCA, k-means, t-tests, ANOVA, chi-square, bootstrap, Bayesian inference, Monte Carlo, power analysis, Markov chains and more. Each repo has detailed use cases, a preview chart, a Windows executable in its release, and unit tests — **43 tests** total. MIT © S M Nazmuz Sakib · sakibpedia@gmail.com.
 
 ## Featured: Lingua Lab
 
@@ -37,7 +354,7 @@ Twenty Windows-ready genome analysis and genetic engineering tools, each a separ
 
 **Full application:** [genome-workbench](https://github.com/Sakibpedia/genome-workbench) packages all twenty tools into one installable Windows executable with a unified CLI, batch processing, HTML reports and a local web dashboard.
 
-Start with [gc-content](https://github.com/Sakibpedia/gc-content): run `dist\gc-content.exe sample.fasta`, view the [cover image](https://github.com/Sakibpedia/gc-content/blob/main/assets/cover.png) and the [demo video](https://github.com/Sakibpedia/gc-content/blob/main/assets/demo.mp4).
+Start with [gc-content](https://github.com/Sakibpedia/gc-content): run `dist\gc-content.exe sample.fasta`, view the [cover image](https://raw.githubusercontent.com/Sakibpedia/gc-content/main/assets/cover.png) and the [demo video](https://raw.githubusercontent.com/Sakibpedia/gc-content/main/assets/demo.mp4).
 
 ## Featured: AI/ML Toolkit
 
@@ -91,6 +408,150 @@ Two more original AI engines, also dependency-free:
 
 Together: **103 unit tests** across five AI + dev engines. With AI Security Lab's 89, Atlas RAG's 65, Lingua Lab's 83 and StatLab's 43: **383 automated tests** and counting.
 
+## Advanced AI systems
+
+The AI work is deliberately built *below* the framework layer. Where a typical demo calls an API, these repos implement the mechanism, expose its internals, and attach a benchmark so the claims are checkable.
+
+### Design principles
+
+| Principle | Practice |
+|---|---|
+| Mechanism before magic | BPE merges, BM25 IDF, SVD projections and Naive Bayes posteriors are computed in-repo, with tests asserting intermediate values. |
+| Small, auditable surfaces | One process, one CLI, one output contract. No hidden services, no required API key, no telemetry. |
+| Bounded autonomy | Agents run under step/call budgets; retrievers abstain when evidence is weak; scanners refuse unsafe flag combinations. |
+| Evidence in the output | `[file:line]` citations, SARIF findings, JSON traces and benchmark scores travel with the answer. |
+| Failure modes documented | [facial-analytics](https://github.com/Sakibpedia/facial-analytics) states what LBP/HOG cannot do; the RAG repos state what BM25 and SVD miss. |
+
+### Retrieval pipeline (Atlas RAG / PocketRAG)
+
+```mermaid
+flowchart LR
+    A[Corpus] --> B[Paragraph-aware chunking]
+    B --> C[BPE tokenization]
+    C --> D[BM25 sparse scores]
+    C --> E[SVD dense embeddings]
+    D --> F[Candidate pool]
+    E --> F
+    F --> G[Logistic reranker]
+    G --> H[Plan / retrieve / reflect]
+    H --> I[Grounded answer + citations]
+    H -->|insufficient evidence| J[Abstain]
+```
+
+### Agent runtime (AgentKit / FlowForge)
+
+```mermaid
+flowchart TD
+    U[User goal] --> G[Guardrails]
+    G --> P[Planner]
+    P --> T[Tool registry]
+    T --> M[Memory]
+    M --> B{Step / call budget}
+    B -->|within budget| P
+    B -->|exceeded| S[Stop and emit full trace]
+    S --> O[JSON trace]
+```
+
+### Security and monitoring stack (AI Security Lab)
+
+```mermaid
+flowchart LR
+    I[Prompt / repo / host / logs] --> D1[Promptshield: Naive Bayes + rules]
+    I --> D2[Secretsentinel: Shannon entropy]
+    I --> D3[Portlens: CIDR + risk triage]
+    I --> D4[Anomalyd: z-scores over six features]
+    D1 --> R[SARIF / JSON findings]
+    D2 --> R
+    D3 --> R
+    D4 --> R
+```
+
+### Benchmarks and evaluation
+
+| System | What is measured | Scale |
+|---|---|---|
+| Atlas RAG | Retrieval quality + grounded answering on a fixed IR benchmark | 26 documents, 20 questions, 65 tests |
+| AI Security Lab | Native test suites across four languages | 89 tests total |
+| ContextPack family | Unit tests per engine, CI on Python 3.10–3.12 | 103 tests total |
+| Lingua Lab | Language primitives against hand-built fixtures | 83 tests |
+| StatLab | Statistical routines with deterministic fixtures | 43 tests |
+
+## AI explainer gallery
+
+Eight self-contained SVG animations — no JavaScript, no external assets, no API calls. Each one is a visual version of a mechanism that appears in the repositories above.
+
+### Retrieval, reranking and abstention
+
+<img src="assets/rag.svg" width="480" alt="Animated RAG pipeline: corpus, chunking, BM25 and SVD, reranker, answer and an abstain branch" />
+
+Dots carry a query from the corpus through chunking and BPE, into sparse BM25 and dense SVD retrieval, then through the learned reranker. The green answer node pulses when a grounded answer is emitted; the red branch fires when evidence is too thin — the abstention path in [Atlas RAG](https://github.com/Sakibpedia/atlas-rag).
+
+### Gradient descent
+
+<img src="assets/gradient-descent.svg" width="480" alt="Animated ball rolling down a convex loss curve" />
+
+A ball rolls down a convex loss surface using `w ← w − η · ∇L(w)`. The amber dashed line marks the converged minimum. The same update rule underlies `linear-regression-lite` and `logistic-regression-lite`.
+
+### k-means
+
+<img src="assets/kmeans.svg" width="480" alt="Animated k-means clusters with moving centroids" />
+
+Two steps repeat each iteration: assign each point to its nearest centroid, then move each centroid to the mean of its assigned points. The translucent circles breathe as clusters settle — the mechanism behind [kmeans-lite](https://github.com/Sakibpedia/kmeans-lite).
+
+### Bounded agent loop
+
+<img src="assets/agent-loop.svg" width="480" alt="Animated plan, act, observe, reflect loop with a draining budget" />
+
+The dot circles plan → act → observe → reflect while the red budget bar drains with each step and tool call. When it empties, the run halts and emits a JSON trace instead of silently drifting — the contract in [AgentKit](https://github.com/Sakibpedia/agentkit) and [FlowForge](https://github.com/Sakibpedia/contextpack/tree/main/flowforge).
+
+### Anomaly detection
+
+<img src="assets/anomaly.svg" width="480" alt="Animated time-series spike crossing a z-score threshold" />
+
+A single spike crosses the `μ + 3σ` threshold and the finding lights up. Six features, z-scores, no training stage — the entire idea behind [anomalyd](https://github.com/Sakibpedia/anomalyd).
+
+### Byte-pair encoding
+
+<img src="assets/tokenizer.svg" width="480" alt="Animated BPE merge from characters to subword tokens" />
+
+Characters merge into frequent subwords, then map to integer IDs. This is the first stage of both [Atlas RAG](https://github.com/Sakibpedia/atlas-rag) and [PocketRAG](https://github.com/Sakibpedia/pocket-rag).
+
+### Self-attention
+
+<img src="assets/attention.svg" width="480" alt="Animated self-attention matrix with a sweeping highlight" />
+
+Every token attends to every other token; darker cells mean larger weights. The red frame scans the position being updated. This is the idea behind the retrieval and chunking work in [Atlas RAG](https://github.com/Sakibpedia/atlas-rag) and [semantic-chunk](https://github.com/Sakibpedia/semantic-chunk).
+
+### Prompt-injection filtering
+
+<img src="assets/promptshield.svg" width="480" alt="Animated prompt injection filter" />
+
+A malicious instruction is scored by a from-scratch Naive Bayes model plus weighted rules: suspicious text is blocked, ordinary text passes through with secrets redacted. An animated portrait of [promptshield](https://github.com/Sakibpedia/promptshield) and the [AI Security Lab](https://github.com/Sakibpedia/ai-security-lab).
+
+### Interactive playground
+
+[**Open the playground**](assets/ai-playground.html) — one self-contained page, three live demos:
+
+1. **k-means** — click to add points and watch the three centroids re-converge; iteration count and inertia update live.
+2. **Gradient descent** — drag the learning-rate slider, run the optimiser, and watch overshoot versus convergence on a quadratic.
+3. **BM25 search** — type a query and see four documents ranked by term-frequency / inverse-document-frequency score, with live bars.
+
+[**Open the cursor-following cat**](assets/cursor-cat.html) — its eyes track your mouse and a click makes it blink. Both pages are plain HTML + vanilla JavaScript; GitHub strips scripts from profile READMEs, so they live as repo files that can be opened locally or served through GitHub Pages.
+
+## Research to code
+
+The map is thematic rather than a claim that any single repository implements a specific paper — the through-line is the problem class.
+
+| Research theme | Representative publication | Code counterpart |
+|---|---|---|
+| Customer purchase prediction / recommendations | *Artificial Intelligence Model for Analyzing the Buying Patterns of Customers*; *Restaurant Sales Prediction Using Machine Learning* | [mf-recommender](https://github.com/Sakibpedia/mf-recommender), [logistic-regression-lite](https://github.com/Sakibpedia/logistic-regression-lite), [decision-tree-lite](https://github.com/Sakibpedia/decision-tree-lite) |
+| Fuzzy early-warning systems | *Multi-cluster-Based River Flood Early Warning System Using Fuzzy-Logic-Based Learning* | [forecast-lite](https://github.com/Sakibpedia/forecast-lite), [drift-detector](https://github.com/Sakibpedia/drift-detector), [metrics-lab](https://github.com/Sakibpedia/metrics-lab) |
+| cancer dataset comparison / clinical ratios | *Converging Cancer Profiles in Bangladesh*; *Pretreatment Neutrophil-to-Lymphocyte Ratio* | [pca-lite](https://github.com/Sakibpedia/pca-lite), [stat-lab tools](https://github.com/Sakibpedia?tab=repositories&q=stat), [kmeans-lite](https://github.com/Sakibpedia/kmeans-lite) |
+| Adversarial and edge-network security | *Neuro-Generative Adversarial Mechanism for Real-Time Malware Morphing Detection* (patent) | [AI Security Lab](https://github.com/Sakibpedia/ai-security-lab), [promptshield](https://github.com/Sakibpedia/promptshield), [anomalyd](https://github.com/Sakibpedia/anomalyd) |
+| Language modelling and Bengali Unicode | *Mathematical Models and Formulas for Language Development and Disorders* | [Lingua Lab](https://github.com/Sakibpedia/lingua-lab), [lingua-bengali](https://github.com/Sakibpedia/lingua-bengali), [sequence-labeler](https://github.com/Sakibpedia/sequence-labeler) |
+| Statistical methodology | *Fixed Point Theory and Insurance Loss Modeling*; *Quantum Modular Arithmetic Theory* | [StatLab](https://github.com/Sakibpedia?tab=repositories&q=stat), [bootstrap](https://github.com/Sakibpedia/bootstrap), [montecarlo](https://github.com/Sakibpedia/montecarlo) |
+| Trust, transparency and supply chains | *Blockchain Technology for Smart Contracts* | [repocheck](https://github.com/Sakibpedia/repocheck), [dcoshield](https://github.com/Sakibpedia/dcoshield), [sigcheck](https://github.com/Sakibpedia/sigcheck) |
+
 ## What I'm working on
 
 - **AI + developer tooling** — making repositories safe and cheap to feed into LLMs. ContextPack is the first release; [Atlas RAG](https://github.com/Sakibpedia/atlas-rag) takes retrieval from first principles.
@@ -98,6 +559,7 @@ Together: **103 unit tests** across five AI + dev engines. With AI Security Lab'
 - **Open source** — hunting down real bugs in popular projects and shipping tested fixes (log below).
 - **Bengali-language games** — small Godot 4 games built on real OpenStreetMap data from neighbourhoods in Dhaka.
 - **Design & visualisation** — Python-based architectural and interior-design studies.
+- **Editorial work** — coordinating an SDG 6 scientific volume for Springer Nature while continuing peer-review assignments.
 
 ## Open source contributions
 
@@ -136,10 +598,11 @@ PRs are open and under review; I keep this log current as they land.
 
 | Project | What it is |
 |---|---|
-| [stat-lab](https://github.com/Sakibpedia/stat-lab) | Hub for 20 Windows statistical CLI tools with native `.exe` releases |
+| [stat tools](https://github.com/Sakibpedia?tab=repositories&q=stat) | Twenty Windows statistical CLI tools with native `.exe` releases |
 | [statsum](https://github.com/Sakibpedia/statsum) | Descriptive statistics CLI (Windows exe) |
 | [linreg](https://github.com/Sakibpedia/linreg) | OLS regression CLI (Windows exe) |
 | [bootstrap](https://github.com/Sakibpedia/bootstrap) | Bootstrap confidence intervals (Windows exe) |
+| [montecarlo](https://github.com/Sakibpedia/montecarlo) | Monte Carlo simulation CLI |
 | [lingua-lab](https://github.com/Sakibpedia/lingua-lab) | Hub for 20 dependency-free analytical-linguistics libraries (83 tests) |
 | [lingua-syllable](https://github.com/Sakibpedia/lingua-syllable) | Rule-based English syllable counting |
 | [lingua-sentiment](https://github.com/Sakibpedia/lingua-sentiment) | Explainable lexicon sentiment with negation handling |
@@ -170,15 +633,36 @@ PRs are open and under review; I keep this log current as they land.
 | [mirpur12-flood-response](https://github.com/Sakibpedia/mirpur12-flood-response) | 2.5D emergency rescue game on the streets of Mirpur 12 |
 | [nikunja-bazaar-rpg](https://github.com/Sakibpedia/nikunja-bazaar-rpg) | Market RPG with XP, skills, quests and 15 nights |
 
+## How I work
+
+1. **Reproduce first.** A bug report becomes a failing test or a captured fixture before any fix is written — true for the scraper backscrapers, the pytest `prepend` edge case, and the OpenSRE integration store.
+2. **Keep dependencies honest.** A repository should state exactly what it needs; "standard library only" is a feature, not an apology.
+3. **Document limits.** Every AI tool says what it cannot do. Verification is part of the deliverable.
+4. **Leave a trail.** JSON output, SARIF, traces, release binaries and rich READMEs mean the next person can check the result without trusting the author.
+5. **Close the loop.** Research inspires code; code exposes edge cases; those edge cases become the next test or the next paper.
+
+## Roadmap
+
+- **Retrieval** — add hybrid fusion experiments and a query-rewriting stage to [Atlas RAG](https://github.com/Sakibpedia/atlas-rag), with the IR benchmark as the gate.
+- **Agents** — typed tool schemas and replayable traces in [AgentKit](https://github.com/Sakibpedia/agentkit) and [FlowForge](https://github.com/Sakibpedia/contextpack/tree/main/flowforge).
+- **Security** — more language targets for [AI Security Lab](https://github.com/Sakibpedia/ai-security-lab) and SARIF aggregation across all four scanners.
+- **Developer tooling** — deeper AST rules for [nullguard](https://github.com/Sakibpedia/nullguard) and additional CI modes for [repocheck](https://github.com/Sakibpedia/repocheck).
+- **Games** — more Dhaka neighbourhoods mapped from OpenStreetMap data into Godot 4 scenes.
+- **Research** — continue the SDG 6 volume editorial work and convert published fuzzy/forecasting models into reproducible reference implementations.
+
 ## Stack
 
-Python · JavaScript · TypeScript · Go · Rust · GDScript · Godot 4 · OpenStreetMap · GitHub Actions
+Python · JavaScript · TypeScript · Go · Rust · GDScript · Godot 4 · OpenStreetMap · NumPy · SARIF · SQL · GitHub Actions
 
 ## Get in touch
 
 - GitHub: [@Sakibpedia](https://github.com/Sakibpedia)
 - Email: [sakibpedia@gmail.com](mailto:sakibpedia@gmail.com)
+- LinkedIn: [S M Nazmuz Sakib](https://www.linkedin.com/in/smnazmuzsakib)
+- ORCID: [0000-0001-9310-3014](https://orcid.org/0000-0001-9310-3014)
+- Google Scholar: [citation profile](https://scholar.google.ca/citations?hl=en&user=x9Pr2WMAAAAJ)
+- Scopus: [Author ID 57743292000](https://www.scopus.com/authid/detail.uri?authorId=57743292000)
 
 ---
 
-*This repo doubles as my GitHub profile README.*
+*This repo doubles as my GitHub profile README. © S M Nazmuz Sakib · MIT where a repository states MIT.*

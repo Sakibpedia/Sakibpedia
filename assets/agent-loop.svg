@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 200" width="480" height="200" role="img" aria-label="Animated bounded agent loop">
+  <rect x="1" y="1" width="478" height="198" rx="16" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="20" y="28" font-family="system-ui,sans-serif" font-size="15" font-weight="700" fill="#0f172a">Agent runtime · bounded by step and call budgets</text>
+
+  <path id="loop" d="M240 98 m -66 0 a 66 66 0 1 1 132 0 a 66 66 0 1 1 -132 0" stroke="#cbd5e1" stroke-width="2" fill="none" stroke-dasharray="5 6"/>
+
+  <g font-family="system-ui,sans-serif" font-size="10" fill="#334155" text-anchor="middle">
+    <g><rect x="203" y="24" width="74" height="24" rx="7" fill="#dbeafe" stroke="#3b82f6"/><text x="240" y="40">plan</text></g>
+    <g><rect x="306" y="88" width="74" height="24" rx="7" fill="#dcfce7" stroke="#22c55e"/><text x="343" y="104">act / tool</text></g>
+    <g><rect x="203" y="150" width="74" height="24" rx="7" fill="#fef3c7" stroke="#f59e0b"/><text x="240" y="166">observe</text></g>
+    <g><rect x="100" y="88" width="74" height="24" rx="7" fill="#ede9fe" stroke="#8b5cf6"/><text x="137" y="104">reflect</text></g>
+  </g>
+
+  <circle r="4.5" fill="#0ea5e9">
+    <animateMotion dur="5s" repeatCount="indefinite">
+      <mpath xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#loop"/>
+    </animateMotion>
+  </circle>
+
+  <text x="380" y="64" font-family="system-ui,sans-serif" font-size="10" fill="#64748b">budget</text>
+  <rect x="380" y="72" width="80" height="12" rx="6" fill="#e2e8f0"/>
+  <rect x="380" y="72" width="76" height="12" rx="6" fill="#f43f5e">
+    <animate attributeName="width" values="76;8;76" keyTimes="0;0.8;1" dur="5s" repeatCount="indefinite"/>
+  </rect>
+  <text x="380" y="102" font-family="system-ui,sans-serif" font-size="10" fill="#64748b">trace → JSON</text>
+  <text x="20" y="182" font-family="system-ui,sans-serif" font-size="10" fill="#64748b">The loop halts when the budget runs out and emits a full trace instead of a silent failure.</text>
+</svg>
