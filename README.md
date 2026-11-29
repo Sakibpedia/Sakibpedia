@@ -8,7 +8,7 @@
 
 **Researcher & Inventor** · **CMSA® · FPWMP® · FTIP® · BIDA® · FMVA® · CBCA®**
 
-GitHub: [@Sakibpedia](https://github.com/Sakibpedia) — building developer tools from first principles, open-source fixes, and Bengali-language games, backed by a research practice spanning oncology, climate systems, fuzzy logic, and financial analytics.
+GitHub: [@Sakibpedia](https://github.com/Sakibpedia) — building developer tools from first principles, polyglot suites spanning **44 programming languages**, open-source fixes, and Bengali-language games, backed by a research practice spanning oncology, climate systems, fuzzy logic, and financial analytics.
 
 [![Follow](https://img.shields.io/github/followers/Sakibpedia?style=social&label=Follow)](https://github.com/Sakibpedia)
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
@@ -18,6 +18,17 @@ GitHub: [@Sakibpedia](https://github.com/Sakibpedia) — building developer tool
 ![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178C6?logo=typescript&logoColor=white)
 ![Security](https://img.shields.io/badge/AI%20%2B%20Security-orange)
 ![Godot](https://img.shields.io/badge/Godot-4-478CBF)
+![Java](https://img.shields.io/badge/Java-CPM%20engine-007396?logo=openjdk&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-report%20engine-239120?logo=csharp&logoColor=white)
+![R](https://img.shields.io/badge/R-analytics-276DC3?logo=r&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white)
+![Ruby](https://img.shields.io/badge/Ruby-CC342D?logo=ruby&logoColor=white)
+![Perl](https://img.shields.io/badge/Perl-39457E?logo=perl&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=black)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?logo=cplusplus&logoColor=white)
+![Haskell](https://img.shields.io/badge/Haskell-5D4F85?logo=haskell&logoColor=white)
+![Scala](https://img.shields.io/badge/Scala-DC322F?logo=scala&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?logo=powershell&logoColor=white)
 
 <img src="assets/cat.svg" width="170" alt="An animated cat that blinks, looks around and swishes its tail" />
 
@@ -81,7 +92,7 @@ GitHub: [@Sakibpedia](https://github.com/Sakibpedia) — building developer tool
 
 ## Contents
 
-[Biodata and GitHub](#biodata-and-github) · [At a glance](#at-a-glance) · [Contribution graph](#contribution-graph) · [Research identity](#research-identity) · [Education](#education) · [Editorial leadership](#editorial-leadership) · [Peer review portfolio](#peer-review-portfolio) · [Corporate formations](#corporate-formations) · [Patents](#patents) · [Publications](#publications) · [Certifications](#certifications) · [Courses authored](#courses-authored) · [Memberships and honours](#memberships-and-honours) · [Software portfolio](#software-portfolio) · [Advanced AI systems](#advanced-ai-systems) · [AI explainer gallery](#ai-explainer-gallery) · [Research to code](#research-to-code) · [What I'm working on](#what-im-working-on) · [Open source contributions](#open-source-contributions) · [Selected projects](#selected-projects) · [How I work](#how-i-work) · [Roadmap](#roadmap) · [Stack](#stack) · [Get in touch](#get-in-touch)
+[Biodata and GitHub](#biodata-and-github) · [At a glance](#at-a-glance) · [Contribution graph](#contribution-graph) · [Research identity](#research-identity) · [Education](#education) · [Editorial leadership](#editorial-leadership) · [Peer review portfolio](#peer-review-portfolio) · [Corporate formations](#corporate-formations) · [Patents](#patents) · [Publications](#publications) · [Certifications](#certifications) · [Courses authored](#courses-authored) · [Memberships and honours](#memberships-and-honours) · [Software portfolio](#software-portfolio) · [Featured: Polyglot engineering](#featured-polyglot-engineering) · [Advanced AI systems](#advanced-ai-systems) · [AI explainer gallery](#ai-explainer-gallery) · [Research to code](#research-to-code) · [What I'm working on](#what-im-working-on) · [Open source contributions](#open-source-contributions) · [Selected projects](#selected-projects) · [How I work](#how-i-work) · [Roadmap](#roadmap) · [Stack](#stack) · [Get in touch](#get-in-touch)
 
 <img src="assets/matrix-rain-short.svg" width="100%" alt="Matrix digit rain divider" />
 
@@ -97,7 +108,7 @@ GitHub: [@Sakibpedia](https://github.com/Sakibpedia) — building developer tool
 | Certifications and designations | 80, spanning CFI, SAS, Google, AWS, IBM, Autodesk and university specialisations |
 | Editorial role | Designated Scientific Volume Editor, Springer Nature, 2026–present |
 | Interactive explainers | 16 animated SVG scenes + a 3-demo browser playground |
-| Languages and tooling | Python, Go, Rust, TypeScript, JavaScript, GDScript, SQL, SARIF, GitHub Actions |
+| Languages and tooling | Python, Go, Rust, TypeScript, JavaScript, Java, C#, C, C++, R, PHP, Ruby, Perl, Swift, Kotlin, Scala, Haskell, Lua, Dart, GDScript, SQL, SARIF, GitHub Actions — **44+ languages across the polyglot suites** |
 | Research identity | [ORCID](https://orcid.org/0000-0001-9310-3014) · [Google Scholar](https://scholar.google.ca/citations?hl=en&user=x9Pr2WMAAAAJ) · [Scopus](https://www.scopus.com/authid/detail.uri?authorId=57743292000) |
 
 <img src="assets/matrix-rain-short.svg" width="100%" alt="Matrix digit rain divider" />
@@ -470,6 +481,29 @@ Twenty small, tested AI/ML repositories built from first principles. The flagshi
 
 **89 automated tests** · native test runners in all four languages · zero runtime dependencies in three of the four tools. Start at the [hub](https://github.com/Sakibpedia/ai-security-lab).
 
+## Featured: Polyglot engineering
+
+Two public suites push the "one idea, many languages" approach much further — **44 distinct programming languages** across the work, not just a multi-language stack.
+
+| Repository | What it is |
+|---|---|
+| [Chimera-Polyglot-Engine](https://github.com/Sakibpedia/Chimera-Polyglot-Engine) | A developer utility engine with the **same 14 operations implemented independently in 37 languages**, a uniform `OP ARG` line protocol, a capability registry, fan-out consensus across runtimes, a 17-vector conformance suite, CLI, Qt-free Python orchestrator, Windows `.exe`, and English/Bengali docs. |
+| [Sakib-Project-Manager](https://github.com/Sakibpedia/Sakib-Project-Manager) | A **real-world bilingual project-management desktop app**: 13 Qt pages for projects, tasks, Gantt/CPM, Kanban, resources, time tracking, budget, risks, reports and settings. The specialist engines are **Java** (critical-path scheduling), **C#** (HTML reporting) and **R** (statistical forecasting), with Python fallbacks when those runtimes are absent. Ships a 344 MB one-file `.exe` (Git LFS), a 12-image bilingual tutorial and a demo MP4. |
+
+A third build, **Sakib Engine**, extended the same polyglot pattern to **44 languages** in a bilingual (English/বাংলা) Qt productivity suite — notes, tasks, file tools, image studio, data lab, text lab, PDF reporting and a language-engine browser. Copyright © S M Nazmuz Sakib · sakibpedia@gmail.com · MIT.
+
+### Language coverage
+
+| Family | Languages implemented |
+|---|---|
+| Scripting & web | Python, JavaScript, TypeScript, PHP, Ruby, Perl, Lua, Bash, PowerShell, CoffeeScript, VB.NET |
+| Systems & compiled | C, C++, C#, Rust, Go, Zig, Nim, D, Fortran, Pascal, Objective-C, Swift |
+| JVM | Java, Kotlin, Scala, Clojure, Groovy |
+| Functional & logic | Haskell, Elixir, Erlang, F#, OCaml, Scheme/Racket, Common Lisp, Prolog |
+| Data & statistics | R, Julia, SQL (SQLite), AWK, sed, Tcl, Crystal, Dart |
+
+**44 languages total.** Each implementation is a standalone program using a one-line stdin/stdout protocol, so a runtime can be swapped, tested or replaced without touching the GUI.
+
 ## Featured: ContextPack
 
 [**ContextPack**](https://github.com/Sakibpedia/contextpack) turns a repository into one LLM-ready context file — with secrets redacted, a token budget, and **zero dependencies**.
@@ -651,6 +685,7 @@ The map is thematic rather than a claim that any single repository implements a 
 - **AI + security** — building small, tested defensive tools in Python, Go, TypeScript and Rust under [AI Security Lab](https://github.com/Sakibpedia/ai-security-lab).
 - **Open source** — hunting down real bugs in popular projects and shipping tested fixes (log below).
 - **Bengali-language games** — small Godot 4 games built on real OpenStreetMap data from neighbourhoods in Dhaka.
+- **Polyglot suites** — one line protocol implemented independently in 37–44 languages: [Chimera](https://github.com/Sakibpedia/Chimera-Polyglot-Engine) and the Java/C#/R [Sakib Project Manager](https://github.com/Sakibpedia/Sakib-Project-Manager).
 - **Design & visualisation** — Python-based architectural and interior-design studies.
 - **Editorial work** — coordinating an SDG 6 scientific volume for Springer Nature while continuing peer-review assignments.
 
@@ -731,6 +766,8 @@ PRs are open and under review; I keep this log current as they land.
 | [kajla-night-market-tycoon](https://github.com/Sakibpedia/kajla-night-market-tycoon) | Market simulation across 15 business nights, with real Dhaka geography |
 | [mirpur12-flood-response](https://github.com/Sakibpedia/mirpur12-flood-response) | 2.5D emergency rescue game on the streets of Mirpur 12 |
 | [nikunja-bazaar-rpg](https://github.com/Sakibpedia/nikunja-bazaar-rpg) | Market RPG with XP, skills, quests and 15 nights |
+| [Chimera-Polyglot-Engine](https://github.com/Sakibpedia/Chimera-Polyglot-Engine) | 37-language utility engine with consensus fan-out, conformance suite and Windows `.exe` |
+| [Sakib-Project-Manager](https://github.com/Sakibpedia/Sakib-Project-Manager) | Java + C# + R bilingual project-management desktop suite with 13 pages and a 344 MB executable |
 
 <img src="assets/matrix-rain-short.svg" width="100%" alt="Matrix digit rain divider" />
 
@@ -762,7 +799,7 @@ PRs are open and under review; I keep this log current as they land.
 
 ## Stack
 
-Python · JavaScript · TypeScript · Go · Rust · GDScript · Godot 4 · OpenStreetMap · NumPy · SARIF · SQL · GitHub Actions
+Python · JavaScript · TypeScript · Java · C# · C · C++ · R · Go · Rust · PHP · Ruby · Perl · Swift · Kotlin · Scala · Haskell · Elixir · Erlang · Clojure · F# · Lua · Dart · PowerShell · GDScript · Godot 4 · OpenStreetMap · NumPy · pandas · PySide6/Qt · SQLite · SARIF · SQL · Git LFS · GitHub Actions — **44 languages in the polyglot suites**
 
 <img src="assets/matrix-rain-short.svg" width="100%" alt="Matrix digit rain divider" />
 
