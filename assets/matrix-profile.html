@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>S M Nazmuz Sakib · Matrix profile</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: #000; color: #fff; }
+  body {
+    font: 16px/1.65 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    min-height: 100vh;
+  }
+  #rain { position: fixed; inset: 0; width: 100%; height: 100%; z-index: -1; display: block; }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 2.5rem 1.1rem 5rem; }
+  h1 { color: #ff5c5c; font-size: clamp(2rem, 5vw, 3.4rem); margin: 0; text-shadow: 0 0 18px rgba(255,92,92,.45); }
+  h2 { color: #39d353; font-size: 1.25rem; margin: 0 0 1rem; letter-spacing: .04em; }
+  h3 { color: #58a6ff; margin: 0 0 .6rem; }
+  p { color: #e6edf3; }
+  a { color: #58a6ff; text-decoration: none; border-bottom: 1px dotted #58a6ff; }
+  a:hover { color: #39d353; border-color: #39d353; }
+  .card {
+    background: rgba(0, 0, 0, .78);
+    border: 1px solid #1f6f3c;
+    border-radius: 12px;
+    padding: 1.25rem 1.35rem;
+    margin: 1.1rem 0;
+    box-shadow: 0 0 26px rgba(57, 211, 83, .08);
+  }
+  .typing { color: #39d353; min-height: 1.8rem; font-size: 1.15rem; }
+  .caret { display: inline-block; width: 9px; background: #39d353; animation: blink 1s steps(1) infinite; }
+  @keyframes blink { 50% { opacity: 0; } }
+  .cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.1rem; }
+  table { width: 100%; border-collapse: collapse; }
+  td { padding: .32rem .5rem; border-bottom: 1px solid #16301f; vertical-align: top; }
+  td:first-child { color: #7ee787; width: 38%; white-space: nowrap; }
+  td:last-child { color: #fff; }
+  ul { padding-left: 1.1rem; }
+  li { margin: .35rem 0; }
+  .tags span {
+    display: inline-block; margin: .2rem .35rem .2rem 0; padding: .18rem .55rem;
+    border: 1px solid #30363d; border-radius: 999px; color: #e6edf3; font-size: .85rem;
+  }
+  .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: .8rem; }
+  .gallery figure { margin: 0; text-align: center; }
+  .gallery img { width: 100%; border-radius: 8px; }
+  .gallery figcaption { color: #9fb0c8; font-size: .78rem; margin-top: .3rem; }
+  .wide { width: 100%; border-radius: 10px; display: block; margin: .8rem 0; }
+  .cat { display: block; margin: 0 auto; width: 180px; }
+  .note { color: #8b9bb4; font-size: .85rem; }
+</style>
+</head>
+<body>
+<canvas id="rain" aria-hidden="true"></canvas>
+
+<div class="wrap">
+  <div class="card" style="text-align:center">
+    <h1>S M Nazmuz Sakib</h1>
+    <div class="typing"><span id="typed"></span><span class="caret">&nbsp;</span></div>
+    <p>Researcher &amp; Inventor · CMSA® · FPWMP® · FTIP® · BIDA® · FMVA® · CBCA®</p>
+    <p>
+      <a href="https://github.com/Sakibpedia">GitHub</a> ·
+      <a href="mailto:sakibpedia@gmail.com">Email</a> ·
+      <a href="https://www.linkedin.com/in/smnazmuzsakib">LinkedIn</a> ·
+      <a href="https://orcid.org/0000-0001-9310-3014">ORCID</a> ·
+      <a href="https://scholar.google.ca/citations?hl=en&amp;user=x9Pr2WMAAAAJ">Google Scholar</a> ·
+      <a href="https://www.scopus.com/authid/detail.uri?authorId=57743292000">Scopus</a>
+    </p>
+    <img class="cat" src="cat.svg" alt="Animated cat">
+    <p class="note">Full cursor-following cat (eyes, head, body, tail + scroll): <a href="cursor-cat.html">open here</a></p>
+  </div>
+
+  <div class="cols">
+    <section class="card">
+      <h2>Biodata</h2>
+      <table>
+        <tr><td>Name</td><td>S M Nazmuz Sakib</td></tr>
+        <tr><td>Role</td><td>Researcher &amp; Inventor</td></tr>
+        <tr><td>Education</td><td>LLB (Honours), Dhaka International University, 2019–2023 · CGPA 3.31/4.00</td></tr>
+        <tr><td>Based in</td><td>Dhaka, Bangladesh</td></tr>
+        <tr><td>Chess</td><td>FIDE Arena Grand Master</td></tr>
+        <tr><td>Editorial</td><td>Scientific Volume Editor, Springer Nature (SDG 6), 2026–present</td></tr>
+        <tr><td>Reviewing</td><td>70 verified evaluations (ORCID / Clarivate)</td></tr>
+      </table>
+    </section>
+    <section class="card">
+      <h2>GitHub details</h2>
+      <table>
+        <tr><td>Profile</td><td><a href="https://github.com/Sakibpedia">@Sakibpedia</a></td></tr>
+        <tr><td>Repositories</td><td>220+ public</td></tr>
+        <tr><td>Automated tests</td><td>383</td></tr>
+        <tr><td>Publications</td><td>39 peer-reviewed</td></tr>
+        <tr><td>Patents</td><td>6 · Germany, India, UK, Australia</td></tr>
+        <tr><td>Certifications</td><td>80</td></tr>
+      </table>
+      <div class="tags"><span>Python</span><span>Go</span><span>Rust</span><span>TypeScript</span><span>JavaScript</span><span>GDScript</span></div>
+    </section>
+  </div>
+
+  <section class="card">
+    <h2>Contribution graph</h2>
+    <img class="wide" src="snake-dark.svg" alt="Animated contribution snake built from real data">
+    <p class="note">Snake follows 365 days of real contribution data; refreshed daily by GitHub Actions.</p>
+  </section>
+
+  <section class="card">
+    <h2>Featured work</h2>
+    <ul>
+      <li><a href="https://github.com/Sakibpedia?tab=repositories&amp;q=stat">StatLab</a> — 20 Windows statistical CLI tools</li>
+      <li><a href="https://github.com/Sakibpedia/lingua-lab">Lingua Lab</a> — 20 dependency-free linguistics libraries</li>
+      <li><a href="https://github.com/Sakibpedia/genome-workbench">Genome Lab</a> — 20 genome tools in one workbench</li>
+      <li><a href="https://github.com/Sakibpedia/atlas-rag">Atlas RAG</a> — BPE, BM25, SVD, reranking, abstention</li>
+      <li><a href="https://github.com/Sakibpedia/ai-security-lab">AI Security Lab</a> — four defensive tools in four languages</li>
+      <li><a href="https://github.com/Sakibpedia/contextpack">ContextPack</a> — repository → LLM context, zero dependencies</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2>Animated explainers</h2>
+    <div class="gallery">
+      <figure><img src="rag.svg" alt="RAG pipeline"><figcaption>RAG pipeline</figcaption></figure>
+      <figure><img src="gradient-descent.svg" alt="Gradient descent"><figcaption>Gradient descent</figcaption></figure>
+      <figure><img src="kmeans.svg" alt="k-means"><figcaption>k-means</figcaption></figure>
+      <figure><img src="agent-loop.svg" alt="Agent loop"><figcaption>Agent loop</figcaption></figure>
+      <figure><img src="anomaly.svg" alt="Anomaly detection"><figcaption>Anomaly detection</figcaption></figure>
+      <figure><img src="tokenizer.svg" alt="BPE"><figcaption>BPE tokenization</figcaption></figure>
+      <figure><img src="attention.svg" alt="Self-attention"><figcaption>Self-attention</figcaption></figure>
+      <figure><img src="promptshield.svg" alt="Prompt filter"><figcaption>Prompt filter</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Ambient animations</h2>
+    <img class="wide" src="binary-rain.svg" alt="Binary rain">
+    <img class="wide" src="terminal.svg" alt="Typing terminal">
+    <div class="gallery">
+      <figure><img src="orbit.svg" alt="Orbit"><figcaption>Orbit</figcaption></figure>
+      <figure><img src="dna.svg" alt="DNA"><figcaption>DNA</figcaption></figure>
+      <figure><img src="brain.svg" alt="Brain"><figcaption>Brain</figcaption></figure>
+      <figure><img src="chess-knight.svg" alt="Chess knight"><figcaption>Chess</figcaption></figure>
+      <figure><img src="stars.svg" alt="Stars"><figcaption>Stars</figcaption></figure>
+      <figure><img src="heartbeat.svg" alt="Heartbeat"><figcaption>Heartbeat</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="card" style="text-align:center">
+    <h2>Try the demos</h2>
+    <p><a href="ai-playground.html">AI playground</a> — k-means, gradient descent, BM25 search · <a href="https://github.com/Sakibpedia/Sakibpedia">Full README on GitHub</a></p>
+  </section>
+</div>
+
+<script>
+(function () {
+  var canvas = document.getElementById('rain');
+  var ctx = canvas.getContext('2d');
+  var chars = '1112223330';
+  var w, h, drops, last = 0;
+
+  function resize() {
+    w = canvas.width = window.innerWidth;
+    h = canvas.height = window.innerHeight;
+    drops = [];
+    for (var x = 0; x < Math.floor(w / 16); x++) drops.push(Math.random() * -h / 16);
+  }
+  window.addEventListener('resize', resize);
+  resize();
+
+  function frame(t) {
+    requestAnimationFrame(frame);
+    if (t - last < 45) return;
+    last = t;
+    ctx.fillStyle = 'rgba(0,0,0,0.09)';
+    ctx.fillRect(0, 0, w, h);
+    ctx.font = '15px monospace';
+    for (var i = 0; i < drops.length; i++) {
+      ctx.fillStyle = i % 7 === 0 ? 'rgba(230,237,243,0.9)' : 'rgba(57,211,83,0.85)';
+      ctx.fillText(chars.charAt(Math.floor(Math.random() * chars.length)), i * 16, drops[i] * 16);
+      if (drops[i] * 16 > h && Math.random() > 0.975) drops[i] = 0;
+      drops[i]++;
+    }
+  }
+  requestAnimationFrame(frame);
+
+  var lines = [
+    'S M Nazmuz Sakib',
+    'Researcher & Inventor',
+    'CMSA® · FPWMP® · FTIP®',
+    'Building developer tools from scratch',
+    'Open-source fixes with real tests'
+  ];
+  var li = 0, ci = 0, deleting = false;
+  var typed = document.getElementById('typed');
+  function type() {
+    var full = lines[li];
+    ci += deleting ? -1 : 1;
+    typed.textContent = full.slice(0, ci);
+    var wait = deleting ? 35 : 85;
+    if (!deleting && ci === full.length) { deleting = true; wait = 1400; }
+    else if (deleting && ci === 0) { deleting = false; li = (li + 1) % lines.length; wait = 350; }
+    setTimeout(type, wait);
+  }
+  type();
+})();
+</script>
+</body>
+</html>

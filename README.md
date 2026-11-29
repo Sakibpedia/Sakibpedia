@@ -34,7 +34,11 @@ GitHub: [@Sakibpedia](https://github.com/Sakibpedia) — building developer tool
 
 <sub>More toys: [eight animated AI explainers](#ai-explainer-gallery), eight ambient animations scattered through this page, and a [three-demo playground](assets/ai-playground.html).</sub>
 
+<sub>Full-page Matrix experience — black background, falling 1-2-3 digits and white text: [open the Matrix profile](assets/matrix-profile.html). GitHub strips CSS from READMEs, so the true full-page background lives on that standalone page.</sub>
+
 </div>
+
+<img src="assets/matrix-rain.svg" width="100%" alt="Matrix rain of digits 1, 2 and 3 on a black background" />
 
 ## Biodata and GitHub
 
@@ -79,6 +83,8 @@ GitHub: [@Sakibpedia](https://github.com/Sakibpedia) — building developer tool
 
 [Biodata and GitHub](#biodata-and-github) · [At a glance](#at-a-glance) · [Contribution graph](#contribution-graph) · [Research identity](#research-identity) · [Education](#education) · [Editorial leadership](#editorial-leadership) · [Peer review portfolio](#peer-review-portfolio) · [Corporate formations](#corporate-formations) · [Patents](#patents) · [Publications](#publications) · [Certifications](#certifications) · [Courses authored](#courses-authored) · [Memberships and honours](#memberships-and-honours) · [Software portfolio](#software-portfolio) · [Advanced AI systems](#advanced-ai-systems) · [AI explainer gallery](#ai-explainer-gallery) · [Research to code](#research-to-code) · [What I'm working on](#what-im-working-on) · [Open source contributions](#open-source-contributions) · [Selected projects](#selected-projects) · [How I work](#how-i-work) · [Roadmap](#roadmap) · [Stack](#stack) · [Get in touch](#get-in-touch)
 
+<img src="assets/matrix-rain-short.svg" width="100%" alt="Matrix digit rain divider" />
+
 ## At a glance
 
 | Dimension | Detail |
@@ -94,6 +100,8 @@ GitHub: [@Sakibpedia](https://github.com/Sakibpedia) — building developer tool
 | Languages and tooling | Python, Go, Rust, TypeScript, JavaScript, GDScript, SQL, SARIF, GitHub Actions |
 | Research identity | [ORCID](https://orcid.org/0000-0001-9310-3014) · [Google Scholar](https://scholar.google.ca/citations?hl=en&user=x9Pr2WMAAAAJ) · [Scopus](https://www.scopus.com/authid/detail.uri?authorId=57743292000) |
 
+<img src="assets/matrix-rain-short.svg" width="100%" alt="Matrix digit rain divider" />
+
 ## Contribution graph
 
 <div align="center">
@@ -108,6 +116,8 @@ GitHub: [@Sakibpedia](https://github.com/Sakibpedia) — building developer tool
 
 </div>
 
+<img src="assets/matrix-rain-short.svg" width="100%" alt="Matrix digit rain divider" />
+
 ## Research identity
 
 I work across two connected lanes: **shipping small, auditable software** and **publishing peer-reviewed research**. The code is where ideas get executed; the research is where assumptions get stress-tested. Most projects begin as a question in a paper, become a dependency-light command-line tool, and end up as a tested repository with a Windows executable, a README of real use cases, and a CI matrix.
@@ -120,6 +130,8 @@ Three themes repeat throughout both lanes:
 2. **Bounds and abstention.** A tool should say *"I don't know"* when evidence is thin. That belief shows up as abstention in [Atlas RAG](https://github.com/Sakibpedia/atlas-rag), explicit limit notes in [facial-analytics](https://github.com/Sakibpedia/facial-analytics), and strict/CI modes in the repository-hygiene tools.
 3. **Reproducibility over spectacle.** Deterministic fixtures, pinned test data, native test runners, and machine-readable output (JSON, SARIF) matter more than a flashy demo.
 
+<img src="assets/matrix-rain-short.svg" width="100%" alt="Matrix digit rain divider" />
+
 ## Education
 
 | Qualification | Institution | Period | Result |
@@ -128,6 +140,8 @@ Three themes repeat throughout both lanes:
 
 Legal training sits behind the compliance work below — corporate filings, registered-agent representation, and the careful reading of licences and data-governance terms that shapes how the open-source tools are released.
 
+<img src="assets/matrix-rain-short.svg" width="100%" alt="Matrix digit rain divider" />
+
 ## Editorial leadership
 
 | Role | Publisher / body | Period | Scope |
@@ -135,6 +149,8 @@ Legal training sits behind the compliance work below — corporate filings, regi
 | Designated Scientific Volume Editor | Springer Nature Switzerland AG | 2026 – present | Corresponding book editor for a forthcoming international scientific volume on **SDG 6** — climate technologies and global water-infrastructure engineering frameworks. Verification tracker: Contract ID Edition 688989, [ISBN 9783032403346](https://link.springer.com/book/9783032403346). |
 | Expert Book Chapter Reviewer | IGI Global Publishing | 2022 – 2024 | 15 verified chapter evaluations for technical anthologies in business analytics and software architectures. |
 | Founding contributor to research volumes | Springer Nature, CRC Press / Taylor & Francis, IGI Global | 2022 – present | Book chapters on smart contracts, supply chains, bioeconomy, geriatric dentistry, language disorders, fuzzy decision-making and Web 3. |
+
+<img src="assets/matrix-rain-short.svg" width="100%" alt="Matrix digit rain divider" />
 
 ## Peer review portfolio
 
@@ -169,6 +185,8 @@ Legal training sits behind the compliance work below — corporate filings, regi
 - **S M Nazmuz Sakib LLC** — Colorado, USA, Entity ID **20228036456**. Formed as a domestic entity to manage cross-border compliance infrastructure and provide official corporate representation.
 - **Registered Agent portfolio** — administrative framework for the LLC as designated registered agent for regional startups, including *Bachelor of Science in Physiotherapy Students' Forum Limited* (CO ID 20228060035) and *11111... LLC* (CO ID 20228149843).
 
+<img src="assets/matrix-rain-short.svg" width="100%" alt="Matrix digit rain divider" />
+
 ## Patents
 
 | # | Invention | Jurisdiction / date | Record |
@@ -181,6 +199,8 @@ Legal training sits behind the compliance work below — corporate filings, regi
 | 6 | Computing Apparatus for Analyzing Plant Immunity | Australia · March 2026 | [Design 202520092](https://search.ipaustralia.gov.au/designs/search/details/202520092?s=f1bcd4d7-e388-41f6-a646-b7ee2d397fac) |
 
 The malware-morphing patent is the closest thing to a research-to-code loop in this portfolio: adversarial thinking from the security tools, edge-network constraints, and the same defensive posture used in [AI Security Lab](https://github.com/Sakibpedia/ai-security-lab).
+
+<img src="assets/matrix-rain-short.svg" width="100%" alt="Matrix digit rain divider" />
 
 ## Publications
 
@@ -238,6 +258,8 @@ The malware-morphing patent is the closest thing to a research-to-code loop in t
 39. *Latent Sarcomatous Consequences of Therapeutic Irradiation in Long-Term Brain Tumor Survivors* — APJCN.
 
 </details>
+
+<img src="assets/matrix-rain-short.svg" width="100%" alt="Matrix digit rain divider" />
 
 ## Certifications
 
@@ -381,6 +403,8 @@ The malware-morphing patent is the closest thing to a research-to-code loop in t
 <div align="center">
 <img src="assets/chess-knight.svg" width="180" alt="Bouncing chess knight" />
 </div>
+
+<img src="assets/matrix-rain-short.svg" width="100%" alt="Matrix digit rain divider" />
 
 ## Software portfolio
 
@@ -626,6 +650,8 @@ The map is thematic rather than a claim that any single repository implements a 
 - **Design & visualisation** — Python-based architectural and interior-design studies.
 - **Editorial work** — coordinating an SDG 6 scientific volume for Springer Nature while continuing peer-review assignments.
 
+<img src="assets/matrix-rain-short.svg" width="100%" alt="Matrix digit rain divider" />
+
 ## Open source contributions
 
 PRs are open and under review; I keep this log current as they land.
@@ -658,6 +684,8 @@ PRs are open and under review; I keep this log current as they land.
 | [zonayedpca/AlgoDS.js](https://github.com/zonayedpca/AlgoDS.js/pull/5) | #5 | Added a typed, pure library API (+752 lines, 41 tests) and fixed five data-structure bugs |
 | [mrhm-dev/full-stack-army](https://github.com/mrhm-dev/full-stack-army/pull/141) | #141 | Replaced dead diagram hotlinks with self-contained SVGs in the SDLC lesson |
 | [obra/superpowers](https://github.com/obra/superpowers/issues/2757) | report | Reproduced and verified two visual-companion bugs on Windows with Node 22; fix branch ready |
+
+<img src="assets/matrix-rain-short.svg" width="100%" alt="Matrix digit rain divider" />
 
 ## Selected projects
 
@@ -698,6 +726,8 @@ PRs are open and under review; I keep this log current as they land.
 | [mirpur12-flood-response](https://github.com/Sakibpedia/mirpur12-flood-response) | 2.5D emergency rescue game on the streets of Mirpur 12 |
 | [nikunja-bazaar-rpg](https://github.com/Sakibpedia/nikunja-bazaar-rpg) | Market RPG with XP, skills, quests and 15 nights |
 
+<img src="assets/matrix-rain-short.svg" width="100%" alt="Matrix digit rain divider" />
+
 ## How I work
 
 1. **Reproduce first.** A bug report becomes a failing test or a captured fixture before any fix is written — true for the scraper backscrapers, the pytest `prepend` edge case, and the OpenSRE integration store.
@@ -705,6 +735,8 @@ PRs are open and under review; I keep this log current as they land.
 3. **Document limits.** Every AI tool says what it cannot do. Verification is part of the deliverable.
 4. **Leave a trail.** JSON output, SARIF, traces, release binaries and rich READMEs mean the next person can check the result without trusting the author.
 5. **Close the loop.** Research inspires code; code exposes edge cases; those edge cases become the next test or the next paper.
+
+<img src="assets/matrix-rain-short.svg" width="100%" alt="Matrix digit rain divider" />
 
 ## Roadmap
 
@@ -720,9 +752,13 @@ PRs are open and under review; I keep this log current as they land.
   <img src="assets/heartbeat.svg" width="48%" alt="Animated ECG heartbeat" />
 </p>
 
+<img src="assets/matrix-rain-short.svg" width="100%" alt="Matrix digit rain divider" />
+
 ## Stack
 
 Python · JavaScript · TypeScript · Go · Rust · GDScript · Godot 4 · OpenStreetMap · NumPy · SARIF · SQL · GitHub Actions
+
+<img src="assets/matrix-rain-short.svg" width="100%" alt="Matrix digit rain divider" />
 
 ## Get in touch
 
