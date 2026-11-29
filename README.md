@@ -436,7 +436,7 @@ Twenty Windows-ready genome analysis and genetic engineering tools, each a separ
 | Alignment & evolution | [needleman-wunsch](https://github.com/Sakibpedia/needleman-wunsch) · [smith-waterman](https://github.com/Sakibpedia/smith-waterman) · [phylo-distance](https://github.com/Sakibpedia/phylo-distance) · [haplotype-majority](https://github.com/Sakibpedia/haplotype-majority) |
 | Engineering & QC | [primer-tm](https://github.com/Sakibpedia/primer-tm) · [fastq-qc](https://github.com/Sakibpedia/fastq-qc) · [crispr-guide](https://github.com/Sakibpedia/crispr-guide) · [plasmid-cuts](https://github.com/Sakibpedia/plasmid-cuts) |
 
-**Full application:** [genome-workbench](https://github.com/Sakibpedia/genome-workbench) packages all twenty tools into one installable Windows executable with a unified CLI, batch processing, HTML reports and a local web dashboard.
+**Full application:** [genome-workbench](https://github.com/Sakibpedia/genome-workbench) packages all twenty tools into one installable Windows executable with a unified CLI, batch processing, HTML reports, a local web dashboard, MCP agent access, seeded subsampling, FASTA/FASTQ validation, compressed inputs and SHA-256 audit trails (v1.5.2).
 
 Start with [gc-content](https://github.com/Sakibpedia/gc-content): run `dist\gc-content.exe sample.fasta`, view the [cover image](https://raw.githubusercontent.com/Sakibpedia/gc-content/main/assets/cover.png) and the [demo video](https://raw.githubusercontent.com/Sakibpedia/gc-content/main/assets/demo.mp4).
 
