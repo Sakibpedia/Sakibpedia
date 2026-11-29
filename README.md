@@ -412,6 +412,10 @@ The repositories below are the executable half of the profile. Each suite keeps 
 
 <img src="assets/terminal.svg" width="100%" alt="Terminal window typing out a contextpack command and test results" />
 
+## Featured: BookForge
+
+[**BookForge**](https://github.com/Sakibpedia/bookforge) — a complete Windows AI book-writing application with a native `.exe` release. It plans a long-context outline, writes chapters with an OpenAI-compatible API, and exports PDF, EPUB, DOCX, Markdown, narration scripts, KDP listing metadata, cover specs, style bibles and more — with manuscript QA and **27 tests**. MIT © S M Nazmuz Sakib · sakibpedia@gmail.com.
+
 ## Featured: StatLab
 
 [**StatLab**](https://github.com/Sakibpedia?tab=repositories&q=stat) — twenty standalone statistical analysis tools for Windows, each a native `.exe` built with Go. Descriptive statistics, quartiles, histograms, correlation, regression, PCA, k-means, t-tests, ANOVA, chi-square, bootstrap, Bayesian inference, Monte Carlo, power analysis, Markov chains and more. Each repo has detailed use cases, a preview chart, a Windows executable in its release, and unit tests — **43 tests** total. MIT © S M Nazmuz Sakib · sakibpedia@gmail.com.
@@ -486,7 +490,7 @@ Two more original AI engines, also dependency-free:
 | [**FlowForge**](https://github.com/Sakibpedia/contextpack/tree/main/flowforge) | Workflow engine: DAGs, branches, retries, safe expressions and full traces — 21 tests |
 | [**PromptForge**](https://github.com/Sakibpedia/contextpack/tree/main/promptforge) | Prompt templates, linting, versioning and offline A/B scoring — 25 tests |
 
-Together: **103 unit tests** across five AI + dev engines. With AI Security Lab's 89, Atlas RAG's 65, Lingua Lab's 83 and StatLab's 43: **383 automated tests** and counting.
+Together: **103 unit tests** across five AI + dev engines. With AI Security Lab's 89, Atlas RAG's 65, Lingua Lab's 83, StatLab's 43 and BookForge's 27: **410 automated tests** and counting.
 
 ## Advanced AI systems
 
@@ -691,7 +695,9 @@ PRs are open and under review; I keep this log current as they land.
 
 | Project | What it is |
 |---|---|
+| [bookforge](https://github.com/Sakibpedia/bookforge) | Long-context AI book generator with Windows `.exe` and multi-format publishing exports |
 | [stat tools](https://github.com/Sakibpedia?tab=repositories&q=stat) | Twenty Windows statistical CLI tools with native `.exe` releases |
+| [stat-lab](https://github.com/Sakibpedia/stat-lab) | Hub for 20 Windows statistical CLI tools with native `.exe` releases |
 | [statsum](https://github.com/Sakibpedia/statsum) | Descriptive statistics CLI (Windows exe) |
 | [linreg](https://github.com/Sakibpedia/linreg) | OLS regression CLI (Windows exe) |
 | [bootstrap](https://github.com/Sakibpedia/bootstrap) | Bootstrap confidence intervals (Windows exe) |
